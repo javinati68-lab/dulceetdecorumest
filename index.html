@@ -1,0 +1,2997 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mr. Rocha’s English Class: Wilfred Owen: Is war heroic or futile?</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            serif: ['Lora', 'Georgia', 'serif'],
+          },
+          colors: {
+            trench: {
+              50: '#f5f6f0',
+              100: '#e8ebdd',
+              200: '#d1d7bc',
+              300: '#b3bd94',
+              400: '#94a26e',
+              500: '#768551',
+              600: '#5c693e',
+              700: '#485232',
+              800: '#3b432b',
+              900: '#333a27',
+              950: '#1a1e13',
+            },
+            brass: {
+              400: '#e5b94c',
+              500: '#d4a024',
+              600: '#b58119',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Shiny Blue Border for all inputs, answer boxes, name, and date */
+    .shiny-blue-box {
+      border: 2px solid #2563eb !important;
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.22), 0 0 14px rgba(37, 99, 235, 0.45), inset 0 1px 2px rgba(255, 255, 255, 0.35);
+      transition: all 0.2s ease-in-out;
+    }
+    .shiny-blue-box:focus {
+      outline: none;
+      border-color: #38bdf8 !important;
+      box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.35), 0 0 20px rgba(37, 99, 235, 0.7);
+    }
+    .dark .shiny-blue-box {
+      border-color: #38bdf8 !important;
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2), 0 0 16px rgba(56, 189, 248, 0.45);
+    }
+    .dark .shiny-blue-box:focus {
+      border-color: #7dd3fc !important;
+      box-shadow: 0 0 0 4px rgba(125, 211, 252, 0.35), 0 0 24px rgba(56, 189, 248, 0.75);
+    }
+
+    /* Locked state after Check Answers */
+    .locked-input {
+      opacity: 0.92;
+      cursor: not-allowed !important;
+    }
+    .answer-correct {
+      border-color: #16a34a !important;
+      box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.25), 0 0 12px rgba(22, 163, 74, 0.4) !important;
+    }
+    .answer-incorrect {
+      border-color: #dc2626 !important;
+      box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.25), 0 0 12px rgba(220, 38, 38, 0.4) !important;
+    }
+
+    /* Custom Scrollbar for Section Pills */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Print Styles: Start cleanly at the very top of the page */
+    @media print {
+      @page {
+        margin: 0.5in;
+        size: auto;
+      }
+      html, body {
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+        color: #111827 !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      #print-header-banner {
+        display: block !important;
+      }
+      #results-section {
+        display: block !important;
+        position: static !important;
+        margin-top: 0 !important;
+        padding-top: 0 !important;
+        box-shadow: none !important;
+        border: none !important;
+      }
+      .page-break-avoid {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body class="bg-stone-100 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased transition-colors duration-200 min-h-screen flex flex-col">
+
+  <!-- Top Sticky Header -->
+  <header class="no-print sticky top-0 z-40 bg-trench-800 dark:bg-slate-900 text-white border-b border-trench-700 dark:border-slate-800 shadow-lg">
+    <div class="max-w-6xl mx-auto px-4 py-3">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+        <!-- Title & WW1 Badge -->
+        <div class="flex items-start sm:items-center gap-3">
+          <div class="p-2.5 rounded-xl bg-trench-700 dark:bg-slate-800 border border-trench-500/40 dark:border-brass-500/40 shrink-0 mt-0.5 sm:mt-0">
+            <!-- WW1 Poppy / Helmet SVG Icon -->
+            <svg class="w-7 h-7 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3C7.5 3 4 6.5 4 11h16c0-4.5-3.5-8-8-8z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2 11h20M6 11v3a6 6 0 0012 0v-3" />
+              <circle cx="12" cy="7.5" r="1.2" fill="currentColor" />
+            </svg>
+          </div>
+          <div>
+            <span class="inline-block text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/30 mb-1">
+              World War I Literature &bull; Interactive Worksheet
+            </span>
+            <h1 class="text-base sm:text-lg md:text-xl font-extrabold leading-tight tracking-tight text-white">
+              Mr. Rocha’s English Class: Wilfred Owen: Is war heroic or futile?
+            </h1>
+          </div>
+        </div>
+
+        <!-- Theme Toggle & Quick Submit -->
+        <div class="flex items-center gap-2 self-end md:self-center shrink-0">
+          <button id="theme-toggle-btn" type="button" onclick="toggleTheme()" aria-label="Toggle Dark or Light Mode"
+            class="flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-trench-700 hover:bg-trench-600 dark:bg-slate-800 dark:hover:bg-slate-700 text-white border border-white/15 shadow transition">
+            <svg id="icon-sun" class="w-4 h-4 text-amber-300 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="5"></circle>
+              <path stroke-linecap="round" d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72l1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+            </svg>
+            <svg id="icon-moon" class="w-4 h-4 text-sky-200 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
+            </svg>
+            <span id="theme-label">Dark Mode</span>
+          </button>
+
+          <button type="button" onclick="submitWorksheet()"
+            class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-amber-500 hover:bg-amber-400 text-slate-950 shadow-md transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+            </svg>
+            <span>Submit &amp; Results</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="mt-3">
+        <div class="flex items-center justify-between text-xs font-semibold text-trench-100 dark:text-slate-300 mb-1">
+          <span id="progress-label">Worksheet Progress: 0 of 10 Activities Checked</span>
+          <span id="progress-percent">0%</span>
+        </div>
+        <div class="w-full h-2.5 bg-trench-950/70 dark:bg-slate-800 rounded-full overflow-hidden p-0.5">
+          <div id="progress-bar-fill" class="h-full rounded-full bg-gradient-to-r from-sky-400 via-emerald-400 to-amber-400 transition-all duration-500" style="width: 0%;"></div>
+        </div>
+      </div>
+
+      <!-- Section Pill Navigation -->
+      <nav aria-label="Worksheet Sections" class="mt-2.5 flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1" id="section-nav-pills">
+        <!-- Populated by JS -->
+      </nav>
+    </div>
+  </header>
+
+  <!-- Student Identity & Dropdown Calendar Bar (Always accessible on screen, hidden in print) -->
+  <section class="no-print bg-white dark:bg-slate-900 border-b border-stone-200 dark:border-slate-800 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-3.5">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-end">
+        <!-- Student Name -->
+        <div>
+          <label for="student-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-300 mb-1.5">
+            Student Full Name
+          </label>
+          <div class="relative">
+            <input type="text" id="student-name" placeholder="Type your first and last name..."
+              class="shiny-blue-box w-full px-4 py-2.5 rounded-xl bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-medium text-sm sm:text-base placeholder-slate-400 dark:placeholder-slate-500" />
+          </div>
+        </div>
+
+        <!-- Dropdown Calendar Selector -->
+        <div class="relative" id="calendar-wrapper">
+          <label for="student-date-display" class="block text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-300 mb-1.5">
+            Date (Select from Dropdown Calendar)
+          </label>
+          <button type="button" id="student-date-display" onclick="toggleCalendarDropdown()"
+            class="shiny-blue-box w-full px-4 py-2.5 rounded-xl bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-medium text-sm sm:text-base flex items-center justify-between text-left">
+            <span id="selected-date-text" class="text-slate-500 dark:text-slate-400">Select today's date...</span>
+            <svg class="w-5 h-5 text-blue-600 dark:text-sky-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+          </button>
+
+          <!-- Interactive Dropdown Calendar Popover -->
+          <div id="calendar-dropdown" class="hidden absolute right-0 mt-2 w-80 max-w-[92vw] bg-white dark:bg-slate-800 border-2 border-blue-500 dark:border-sky-400 rounded-2xl shadow-2xl p-4 z-50">
+            <div class="flex items-center justify-between mb-3">
+              <button type="button" onclick="changeCalMonth(-1)" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200" aria-label="Previous Month">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path></svg>
+              </button>
+              <div class="flex items-center gap-1.5">
+                <select id="cal-month-select" onchange="jumpCalDate()" class="text-sm font-bold bg-slate-100 dark:bg-slate-700 text-slate-900 dark:text-white rounded-lg px-2 py-1 border border-slate-300 dark:border-slate-600"></select>
+                <select id="cal-year-select" onchange="jumpCalDate()" class="text-sm font-bold bg-slate-100 dark:bg-slate-700 text-slate-900 dark:text-white rounded-lg px-2 py-1 border border-slate-300 dark:border-slate-600"></select>
+              </div>
+              <button type="button" onclick="changeCalMonth(1)" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200" aria-label="Next Month">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+              </button>
+            </div>
+            <div class="grid grid-cols-7 text-center text-[11px] font-bold text-slate-500 dark:text-slate-400 mb-1">
+              <span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+            </div>
+            <div id="cal-days-grid" class="grid grid-cols-7 gap-1 text-center text-sm"></div>
+            <div class="mt-3 pt-2 border-t border-slate-200 dark:border-slate-700 flex justify-between items-center">
+              <button type="button" onclick="selectTodayDate()" class="text-xs font-bold text-blue-600 dark:text-sky-400 hover:underline">Select Today</button>
+              <button type="button" onclick="closeCalendarDropdown()" class="text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Container -->
+  <main class="flex-grow max-w-5xl w-full mx-auto px-4 py-6 sm:py-8">
+
+    <!-- ========================================================= -->
+    <!-- SECTION 0: INTRODUCTION (ONLY place where Image1 appears) -->
+    <!-- ========================================================= -->
+    <section id="section-0" class="worksheet-section space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl shadow-md border border-stone-200 dark:border-slate-800 overflow-hidden">
+        <div class="bg-gradient-to-r from-trench-800 via-trench-700 to-slate-800 dark:from-slate-800 dark:to-slate-900 px-6 py-5 text-white">
+          <span class="text-xs font-bold uppercase tracking-widest text-amber-300">Introduction &bull; Historical Context</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">Wilfred Owen: Is War Heroic or Futile?</h2>
+          <p class="text-sm sm:text-base text-trench-100 dark:text-slate-300 mt-1">
+            Welcome to Mr. Rocha’s English Class. Complete all 10 interactive activities to investigate how World War I poetry challenged traditional ideas of battlefield glory.
+          </p>
+        </div>
+
+        <div class="p-6 space-y-6">
+          <!-- Image1 Container (Shown ONLY in Introduction) -->
+          <div class="rounded-2xl overflow-hidden border-2 border-trench-300 dark:border-slate-700 bg-stone-50 dark:bg-slate-950 p-2">
+            <img src="Image1.jpg" alt="World War I Trench Warfare and Wilfred Owen Introduction"
+              class="w-full h-auto max-h-[540px] object-contain mx-auto rounded-xl block"
+              onerror="this.onerror=null; this.src='https://placehold.co/1200x600/3b432b/f5f6f0?text=Image1.jpg+%E2%80%94+World+War+I+Introduction+(Place+Image1.jpg+in+same+folder)';" />
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="p-4 rounded-xl bg-trench-50 dark:bg-slate-800/80 border border-trench-200 dark:border-slate-700">
+              <div class="font-bold text-trench-800 dark:text-amber-400 text-sm uppercase tracking-wide mb-1">1. Essential Question</div>
+              <p class="text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+                Before 1914, war was often portrayed as noble, chivalrous, and heroic. Through first-hand trench experience, Wilfred Owen asked: <em>Is dying for one’s country truly sweet, or is modern warfare futile?</em>
+              </p>
+            </div>
+            <div class="p-4 rounded-xl bg-trench-50 dark:bg-slate-800/80 border border-trench-200 dark:border-slate-700">
+              <div class="font-bold text-trench-800 dark:text-amber-400 text-sm uppercase tracking-wide mb-1">2. How It Works</div>
+              <p class="text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+                Enter your <strong>Name</strong> and <strong>Date</strong> at the top. In each activity, click <strong>Check Answers</strong> to see instant feedback. Once checked, answers are locked to preserve your score.
+              </p>
+            </div>
+            <div class="p-4 rounded-xl bg-trench-50 dark:bg-slate-800/80 border border-trench-200 dark:border-slate-700">
+              <div class="font-bold text-trench-800 dark:text-amber-400 text-sm uppercase tracking-wide mb-1">3. Final Report</div>
+              <p class="text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+                Click <strong>Submit &amp; Results</strong> at any time to generate your visual score report, colorful performance charts, 8 personalized recommendations, and printable summary.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Section Navigation -->
+      <div class="flex justify-end">
+        <button type="button" onclick="goToSection(1)"
+          class="flex items-center gap-2 px-6 py-3 rounded-xl font-bold bg-trench-700 hover:bg-trench-600 dark:bg-amber-500 dark:hover:bg-amber-400 text-white dark:text-slate-950 shadow-md transition">
+          <span>Start Activity 1: Video Discussion</span>
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"></path></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- ACTIVITY 1: VIDEO DISCUSSION                              -->
+    <!-- ========================================================= -->
+    <section id="section-1" class="worksheet-section hidden space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl shadow-md border border-stone-200 dark:border-slate-800 p-6 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 dark:border-slate-800 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-sky-400">Activity 1 of 10 &bull; Viewing &amp; Summary</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white mt-0.5">Activity 1: Video Discussion</h2>
+          </div>
+          <span id="badge-act-1" class="px-3 py-1 rounded-full text-xs font-bold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Not Checked</span>
+        </div>
+
+        <p class="text-base font-medium text-slate-800 dark:text-slate-200">
+          Watch the video. Tell Mr. Rocha about the video. <strong>Write 5 sentences.</strong>
+        </p>
+
+        <!-- Video1 Full Available Space -->
+        <div class="w-full rounded-2xl overflow-hidden bg-black border-2 border-stone-300 dark:border-slate-700 shadow-inner">
+          <video id="video1-player" src="Video1.mp4" controls playsinline class="w-full h-auto max-h-[560px] object-contain block mx-auto">
+            Your browser does not support the video tag. Ensure <code>Video1.mp4</code> is in the same folder as this HTML file.
+          </video>
+        </div>
+
+        <!-- Pre-C1 CEFR Sample Sentence -->
+        <div class="p-4 rounded-xl bg-amber-50 dark:bg-amber-950/40 border-l-4 border-amber-500 text-slate-800 dark:text-slate-100">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-amber-800 dark:text-amber-300 mb-1">
+            Sample Sentence (CEFR Pre-C1 Level)
+          </div>
+          <p class="text-sm sm:text-base italic font-serif leading-relaxed">
+            "Through harrowing imagery and a deeply disillusioned tone, Wilfred Owen dismantles the romanticized myth of battlefield glory, exposing the brutal psychological and physical toll endured by young soldiers in the trenches."
+          </p>
+        </div>
+
+        <!-- 5 Sentences Input Box -->
+        <div>
+          <div class="flex items-center justify-between mb-1.5">
+            <label for="act1-input" class="text-sm font-bold text-slate-800 dark:text-slate-200">
+              Your 5 Sentences for Mr. Rocha:
+            </label>
+            <span id="act1-sentence-count" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-blue-100 dark:bg-sky-900/50 text-blue-800 dark:text-sky-300">
+              Sentences detected: 0 / 5
+            </span>
+          </div>
+          <textarea id="act1-input" rows="6" oninput="updateSentenceCounter('act1-input', 'act1-sentence-count', 5)"
+            placeholder="Write 5 complete sentences describing the video here. Start each sentence with a capital letter and end with a period, exclamation mark, or question mark..."
+            class="shiny-blue-box w-full p-4 rounded-xl bg-white dark:bg-slate-800 text-slate-900 dark:text-white text-sm sm:text-base leading-relaxed"></textarea>
+        </div>
+
+        <div id="feedback-act-1" class="hidden p-4 rounded-xl text-sm"></div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+          <button type="button" id="check-btn-1" onclick="checkActivity1()"
+            class="px-5 py-2.5 rounded-xl font-bold bg-blue-600 hover:bg-blue-500 text-white shadow transition flex items-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+            <span>Check Answers</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Prev / Next Navigation -->
+      <div class="flex items-center justify-between gap-4">
+        <button type="button" onclick="goToSection(0)" class="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold bg-stone-200 hover:bg-stone-300 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 17l-5-5m0 0l5-5m-5 5h12"></path></svg>
+          <span>Previous: Introduction</span>
+        </button>
+        <button type="button" onclick="goToSection(2)" class="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold bg-trench-700 hover:bg-trench-600 dark:bg-amber-500 dark:hover:bg-amber-400 text-white dark:text-slate-950 shadow transition">
+          <span>Next: Activity 2 (Comic)</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"></path></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- ACTIVITY 2: COMIC                                         -->
+    <!-- ========================================================= -->
+    <section id="section-2" class="worksheet-section hidden space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl shadow-md border border-stone-200 dark:border-slate-800 p-6 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 dark:border-slate-800 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-sky-400">Activity 2 of 10 &bull; Visual Narrative</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white mt-0.5">Activity 2: Comic</h2>
+          </div>
+          <span id="badge-act-2" class="px-3 py-1 rounded-full text-xs font-bold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Not Checked</span>
+        </div>
+
+        <p class="text-base font-medium text-slate-800 dark:text-slate-200">
+          Read the story from Image2 and <strong>write 5 sentences.</strong>
+        </p>
+
+        <!-- Image2 Full Space Available -->
+        <div class="w-full rounded-2xl overflow-hidden border-2 border-stone-300 dark:border-slate-700 bg-stone-50 dark:bg-slate-950">
+          <img src="Image2.jpg" alt="World War I Comic Story"
+            class="w-full h-auto object-contain block mx-auto"
+            onerror="this.onerror=null; this.src='https://placehold.co/1200x700/3b432b/f5f6f0?text=Image2.jpg+%E2%80%94+Comic+Story+(Place+Image2.jpg+in+same+folder)';" />
+        </div>
+
+        <!-- Simple Sample Sentence -->
+        <div class="p-4 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border-l-4 border-emerald-500 text-slate-800 dark:text-slate-100">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-emerald-800 dark:text-emerald-300 mb-1">
+            Simple Sample Sentence
+          </div>
+          <p class="text-sm sm:text-base font-medium">
+            "The young soldiers are very tired and cold in the muddy trench."
+          </p>
+        </div>
+
+        <!-- 5 Sentences Input Box -->
+        <div>
+          <div class="flex items-center justify-between mb-1.5">
+            <label for="act2-input" class="text-sm font-bold text-slate-800 dark:text-slate-200">
+              Write 5 Sentences About the Comic Story:
+            </label>
+            <span id="act2-sentence-count" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-blue-100 dark:bg-sky-900/50 text-blue-800 dark:text-sky-300">
+              Sentences detected: 0 / 5
+            </span>
+          </div>
+          <textarea id="act2-input" rows="6" oninput="updateSentenceCounter('act2-input', 'act2-sentence-count', 5)"
+            placeholder="Write 5 complete sentences describing what happens in the comic..."
+            class="shiny-blue-box w-full p-4 rounded-xl bg-white dark:bg-slate-800 text-slate-900 dark:text-white text-sm sm:text-base leading-relaxed"></textarea>
+        </div>
+
+        <div id="feedback-act-2" class="hidden p-4 rounded-xl text-sm"></div>
+
+        <div class="pt-2">
+          <button type="button" id="check-btn-2" onclick="checkActivity2()"
+            class="px-5 py-2.5 rounded-xl font-bold bg-blue-600 hover:bg-blue-500 text-white shadow transition flex items-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+            <span>Check Answers</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Prev / Next Navigation -->
+      <div class="flex items-center justify-between gap-4">
+        <button type="button" onclick="goToSection(1)" class="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold bg-stone-200 hover:bg-stone-300 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 17l-5-5m0 0l5-5m-5 5h12"></path></svg>
+          <span>Previous: Activity 1</span>
+        </button>
+        <button type="button" onclick="goToSection(3)" class="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold bg-trench-700 hover:bg-trench-600 dark:bg-amber-500 dark:hover:bg-amber-400 text-white dark:text-slate-950 shadow transition">
+          <span>Next: Activity 3 (Conversation)</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"></path></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- ACTIVITY 3: CONVERSATION (16 Lines A2 CEFR, Cross-out)    -->
+    <!-- ========================================================= -->
+    <section id="section-3" class="worksheet-section hidden space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl shadow-md border border-stone-200 dark:border-slate-800 p-6 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 dark:border-slate-800 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-sky-400">Activity 3 of 10 &bull; Dialogue Matching (CEFR A2)</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white mt-0.5">Activity 3: Conversation in the Trenches</h2>
+          </div>
+          <span id="badge-act-3" class="px-3 py-1 rounded-full text-xs font-bold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Not Checked</span>
+        </div>
+
+        <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300">
+          Two British soldiers in World War I are talking about Wilfred Owen’s poetry. Read <strong>Person A</strong>’s lines and choose the only logical response for <strong>Person B</strong> from each dropdown menu. Once you choose a response, it will be crossed out in the other dropdowns.
+        </p>
+
+        <!-- Image4 Fitting Completely and Correctly -->
+        <div class="w-full rounded-2xl overflow-hidden border-2 border-stone-300 dark:border-slate-700 bg-stone-50 dark:bg-slate-950 p-2">
+          <img src="Image4.jpg" alt="Two British World War I Soldiers Talking"
+            class="w-full h-auto max-h-[460px] object-contain mx-auto rounded-xl block"
+            onerror="this.onerror=null; this.src='https://placehold.co/1100x520/3b432b/f5f6f0?text=Image4.jpg+%E2%80%94+British+Soldiers+Dialogue+(Place+Image4.jpg+in+same+folder)';" />
+        </div>
+
+        <!-- 16-Line Dialogue Container (Rendered by JS) -->
+        <div id="conversation-container" class="space-y-4"></div>
+
+        <div id="feedback-act-3" class="hidden p-4 rounded-xl text-sm"></div>
+
+        <div class="pt-2">
+          <button type="button" id="check-btn-3" onclick="checkActivity3()"
+            class="px-5 py-2.5 rounded-xl font-bold bg-blue-600 hover:bg-blue-500 text-white shadow transition flex items-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+            <span>Check Answers</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Prev / Next Navigation -->
+      <div class="flex items-center justify-between gap-4">
+        <button type="button" onclick="goToSection(2)" class="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold bg-stone-200 hover:bg-stone-300 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 17l-5-5m0 0l5-5m-5 5h12"></path></svg>
+          <span>Previous: Activity 2</span>
+        </button>
+        <button type="button" onclick="goToSection(4)" class="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold bg-trench-700 hover:bg-trench-600 dark:bg-amber-500 dark:hover:bg-amber-400 text-white dark:text-slate-950 shadow transition">
+          <span>Next: Activity 4 (Vocabulary)</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"></path></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- ACTIVITY 4: VOCABULARY                                    -->
+    <!-- ========================================================= -->
+    <section id="section-4" class="worksheet-section hidden space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl shadow-md border border-stone-200 dark:border-slate-800 p-6 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 dark:border-slate-800 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-sky-400">Activity 4 of 10 &bull; Vocabulary in Context</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white mt-0.5">Activity 4: Vocabulary</h2>
+          </div>
+          <span id="badge-act-4" class="px-3 py-1 rounded-full text-xs font-bold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Not Checked</span>
+        </div>
+
+        <p class="text-base font-medium text-slate-800 dark:text-slate-200">
+          Watch <strong>Video2</strong> and study <strong>Image5</strong> below. Then <strong>write 8 complete sentences</strong> using the World War I and Wilfred Owen vocabulary presented.
+        </p>
+
+        <!-- Video2 Full Space Available -->
+        <div class="w-full rounded-2xl overflow-hidden bg-black border-2 border-stone-300 dark:border-slate-700 shadow-inner">
+          <video id="video2-player" src="Video2.mp4" controls playsinline class="w-full h-auto max-h-[540px] object-contain block mx-auto">
+            Your browser does not support the video tag. Ensure <code>Video2.mp4</code> is in the same folder as this HTML file.
+          </video>
+        </div>
+
+        <!-- Image5 Full Space Available -->
+        <div class="w-full rounded-2xl overflow-hidden border-2 border-stone-300 dark:border-slate-700 bg-stone-50 dark:bg-slate-950">
+          <img src="Image5.jpg" alt="World War I Vocabulary Chart"
+            class="w-full h-auto object-contain block mx-auto"
+            onerror="this.onerror=null; this.src='https://placehold.co/1200x650/3b432b/f5f6f0?text=Image5.jpg+%E2%80%94+Vocabulary+Reference+(Place+Image5.jpg+in+same+folder)';" />
+        </div>
+
+        <!-- 8 Sentence Input Fields -->
+        <div class="space-y-3 pt-2" id="vocab-sentences-container">
+          <!-- Populated by JS with 8 numbered shiny-blue-box inputs -->
+        </div>
+
+        <div id="feedback-act-4" class="hidden p-4 rounded-xl text-sm"></div>
+
+        <div class="pt-2">
+          <button type="button" id="check-btn-4" onclick="checkActivity4()"
+            class="px-5 py-2.5 rounded-xl font-bold bg-blue-600 hover:bg-blue-500 text-white shadow transition flex items-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+            <span>Check Answers</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Prev / Next Navigation -->
+      <div class="flex items-center justify-between gap-4">
+        <button type="button" onclick="goToSection(3)" class="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold bg-stone-200 hover:bg-stone-300 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 17l-5-5m0 0l5-5m-5 5h12"></path></svg>
+          <span>Previous: Activity 3</span>
+        </button>
+        <button type="button" onclick="goToSection(5)" class="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold bg-trench-700 hover:bg-trench-600 dark:bg-amber-500 dark:hover:bg-amber-400 text-white dark:text-slate-950 shadow transition">
+          <span>Next: Activity 5 (Dictation)</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"></path></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- ACTIVITY 5: DICTATION (8 Audios + Image3)                 -->
+    <!-- ========================================================= -->
+    <section id="section-5" class="worksheet-section hidden space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl shadow-md border border-stone-200 dark:border-slate-800 p-6 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 dark:border-slate-800 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-sky-400">Activity 5 of 10 &bull; Listening &amp; Transcription</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white mt-0.5">Activity 5: Dictation</h2>
+          </div>
+          <span id="badge-act-5" class="px-3 py-1 rounded-full text-xs font-bold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Not Checked</span>
+        </div>
+
+        <p class="text-base font-medium text-slate-800 dark:text-slate-200">
+          <strong>Listen and write.</strong> Play each audio clip and type the exact sentence you hear, including capital letters and final punctuation.
+        </p>
+
+        <!-- Image3 Fitting Completely and Correctly -->
+        <div class="w-full rounded-2xl overflow-hidden border-2 border-stone-300 dark:border-slate-700 bg-stone-50 dark:bg-slate-950 p-2">
+          <img src="Image3.jpg" alt="Dulce et Decorum Est Trench Scene"
+            class="w-full h-auto max-h-[440px] object-contain mx-auto rounded-xl block"
+            onerror="this.onerror=null; this.src='https://placehold.co/1100x500/3b432b/f5f6f0?text=Image3.jpg+%E2%80%94+Dictation+Scene+(Place+Image3.jpg+in+same+folder)';" />
+        </div>
+
+        <!-- 8 Audio Dictation Items (Rendered by JS) -->
+        <div id="dictation-container" class="space-y-4"></div>
+
+        <div id="feedback-act-5" class="hidden p-4 rounded-xl text-sm"></div>
+
+        <div class="pt-2">
+          <button type="button" id="check-btn-5" onclick="checkActivity5()"
+            class="px-5 py-2.5 rounded-xl font-bold bg-blue-600 hover:bg-blue-500 text-white shadow transition flex items-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+            <span>Check Answers</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Prev / Next Navigation -->
+      <div class="flex items-center justify-between gap-4">
+        <button type="button" onclick="goToSection(4)" class="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold bg-stone-200 hover:bg-stone-300 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 17l-5-5m0 0l5-5m-5 5h12"></path></svg>
+          <span>Previous: Activity 4</span>
+        </button>
+        <button type="button" onclick="goToSection(6)" class="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold bg-trench-700 hover:bg-trench-600 dark:bg-amber-500 dark:hover:bg-amber-400 text-white dark:text-slate-950 shadow transition">
+          <span>Next: Activity 6 (Brain Break)</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"></path></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- ACTIVITY 6: BRAIN BREAK (24-Piece Jigsaw Puzzle of Image3)  -->
+    <!-- ========================================================= -->
+    <section id="section-6" class="worksheet-section hidden space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl shadow-md border border-stone-200 dark:border-slate-800 p-6 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 dark:border-slate-800 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-sky-400">Activity 6 of 10 &bull; Visual Spatial Challenge</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white mt-0.5">Activity 6: Brain Break (24-Piece Puzzle)</h2>
+          </div>
+          <div class="flex items-center gap-2">
+            <span id="puzzle-timer" class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-amber-100 dark:bg-amber-900/50 text-amber-900 dark:text-amber-300 border border-amber-300 dark:border-amber-700">
+              Time: 00:00
+            </span>
+            <span id="badge-act-6" class="px-3 py-1 rounded-full text-xs font-bold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Not Checked</span>
+          </div>
+        </div>
+
+        <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300">
+          Reconstruct <strong>Image3</strong>! Drag and drop (or tap a piece and tap a square on mobile/tablet) each of the <strong>24 shuffled squares</strong> onto the puzzle canvas below to match the target image.
+        </p>
+
+        <!-- Target Reference + Controls -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 items-start">
+          <!-- Target Image Preview -->
+          <div class="p-3.5 rounded-2xl bg-stone-50 dark:bg-slate-800/80 border border-stone-200 dark:border-slate-700 space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-slate-600 dark:text-slate-300">Target Image3</span>
+              <span id="puzzle-placed-count" class="text-xs font-bold text-blue-600 dark:text-sky-400">0 / 24 Placed</span>
+            </div>
+            <div class="rounded-xl overflow-hidden border border-stone-300 dark:border-slate-600 bg-black">
+              <canvas id="puzzle-target-canvas" class="w-full h-auto block"></canvas>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <button type="button" id="puzzle-do-again-btn" onclick="resetPuzzle()"
+                class="flex-1 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-amber-500 hover:bg-amber-400 text-slate-950 shadow transition flex items-center justify-center gap-1.5">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+                <span>Do Again</span>
+              </button>
+              <button type="button" id="check-btn-6" onclick="checkActivity6()"
+                class="flex-1 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-blue-600 hover:bg-blue-500 text-white shadow transition flex items-center justify-center gap-1.5">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+                <span>Check Answers</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Interactive 6x4 Drop Board Canvas -->
+          <div class="lg:col-span-2 space-y-2">
+            <div class="text-xs font-extrabold uppercase tracking-wider text-slate-600 dark:text-slate-300">
+              Puzzle Assembly Canvas (6 Columns &times; 4 Rows = 24 Squares)
+            </div>
+            <div class="shiny-blue-box rounded-2xl overflow-hidden bg-slate-200 dark:bg-slate-800 p-1.5">
+              <canvas id="puzzle-board-canvas" class="w-full h-auto block rounded-xl cursor-pointer touch-none"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- Shuffled Pieces Tray -->
+        <div class="p-4 rounded-2xl bg-stone-100 dark:bg-slate-950 border border-stone-300 dark:border-slate-800">
+          <div class="flex items-center justify-between mb-2.5">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-slate-700 dark:text-slate-300">
+              Shuffled Puzzle Pieces (Drag onto board, or tap a piece then tap a board slot)
+            </span>
+            <span class="text-xs text-slate-500 dark:text-slate-400">Tip: Click a placed piece on the board to return it to the tray</span>
+          </div>
+          <div id="puzzle-tray" class="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-8 gap-2"></div>
+        </div>
+
+        <div id="feedback-act-6" class="hidden p-4 rounded-xl text-sm"></div>
+      </div>
+
+      <!-- Prev / Next Navigation -->
+      <div class="flex items-center justify-between gap-4">
+        <button type="button" onclick="goToSection(5)" class="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold bg-stone-200 hover:bg-stone-300 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 17l-5-5m0 0l5-5m-5 5h12"></path></svg>
+          <span>Previous: Activity 5</span>
+        </button>
+        <button type="button" onclick="goToSection(7)" class="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold bg-trench-700 hover:bg-trench-600 dark:bg-amber-500 dark:hover:bg-amber-400 text-white dark:text-slate-950 shadow transition">
+          <span>Next: Activity 7 (Reading)</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"></path></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- ACTIVITY 7: READING COMPREHENSION                         -->
+    <!-- ========================================================= -->
+    <section id="section-7" class="worksheet-section hidden space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl shadow-md border border-stone-200 dark:border-slate-800 p-6 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 dark:border-slate-800 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-sky-400">Activity 7 of 10 &bull; Biography &amp; Summarizing</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white mt-0.5">Activity 7: Reading Comprehension</h2>
+          </div>
+          <span id="badge-act-7" class="px-3 py-1 rounded-full text-xs font-bold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Not Checked</span>
+        </div>
+
+        <p class="text-base font-medium text-slate-800 dark:text-slate-200">
+          <strong>Listen and read. Select the correct answer</strong> and summarize the biography into five specific, full-sentence bullet points.
+        </p>
+
+        <!-- Image4 Fitting Completely and Correctly -->
+        <div class="w-full rounded-2xl overflow-hidden border-2 border-stone-300 dark:border-slate-700 bg-stone-50 dark:bg-slate-950 p-2">
+          <img src="Image4.jpg" alt="Wilfred Owen Portrait and Historical Context"
+            class="w-full h-auto max-h-[440px] object-contain mx-auto rounded-xl block"
+            onerror="this.onerror=null; this.src='https://placehold.co/1100x480/3b432b/f5f6f0?text=Image4.jpg+%E2%80%94+Wilfred+Owen+Biography+(Place+Image4.jpg+in+same+folder)';" />
+        </div>
+
+        <!-- Audio9 -->
+        <div class="p-4 rounded-xl bg-trench-50 dark:bg-slate-800 border border-trench-200 dark:border-slate-700 flex flex-col sm:flex-row sm:items-center gap-3">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-trench-800 dark:text-amber-400 shrink-0">Audio 9 (Biography Narration):</span>
+          <audio src="Audio9.mp3" controls class="w-full h-10"></audio>
+        </div>
+
+        <!-- Biography Reading Passage -->
+        <article class="p-5 sm:p-6 rounded-2xl bg-stone-50 dark:bg-slate-800/70 border border-stone-200 dark:border-slate-700 space-y-3 text-sm sm:text-base leading-relaxed text-slate-800 dark:text-slate-200">
+          <p>
+            Wilfred Edward Salter Owen was born 18 March 1893 in Oswestry, Shropshire. After school he became a teaching assistant and in 1913 went to France for two years to work as a language tutor. He began writing poetry as a teenager.
+          </p>
+          <p>
+            In 1915 he returned to England to enlist in the army and was commissioned into the Manchester Regiment. After spending the remainder of the year training in England, he left for the western front early in January 1917. After experiencing heavy fighting, he was diagnosed with shellshock. He was evacuated to England and arrived at Craiglockhart War Hospital near Edinburgh in June. There he met the poet Siegfried Sassoon, who already had a reputation as a poet and shared Owen's views. Sassoon agreed to look over Owen's poems, gave him encouragement and introduced him to literary figures such as Robert Graves.
+          </p>
+          <p>
+            Reading Sassoon's poems and discussing his work with Sassoon revolutionised Owen's style and his conception of poetry. He returned to France in August 1918 and in October was awarded the Military Cross for bravery. On 4 November 1918 he was killed while attempting to lead his men across the Sambre canal at Ors. The news of his death reached his parents on 11 November, Armistice Day.
+          </p>
+          <p>
+            Edited by Sassoon and published in 1920, Owen's single volume of poems contain some of the most poignant English poetry of World War One, including 'Dulce et Decorum Est' and 'Anthem for Doomed Youth'.
+          </p>
+        </article>
+
+        <!-- Part A: Select the Correct Answer (Multiple Choice) -->
+        <div class="space-y-4 pt-2">
+          <h3 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+            Part A: Select the Correct Answer
+          </h3>
+          <div id="reading-mc-container" class="space-y-4"></div>
+        </div>
+
+        <!-- Part B: Five Bullet Points Summary -->
+        <div class="space-y-3 pt-3 border-t border-stone-200 dark:border-slate-800">
+          <div class="p-4 rounded-xl bg-blue-50 dark:bg-sky-950/40 border-l-4 border-blue-600 dark:border-sky-400">
+            <p class="text-sm font-bold text-slate-900 dark:text-white">
+              TASK: Read the information on Wilfred Owen. Summarize into five bullet points and be prepared to discuss your ideas. Write in full sentences and be really specific with what you deem to be the most important information.
+            </p>
+          </div>
+          <div id="reading-bullets-container" class="space-y-3"></div>
+        </div>
+
+        <div id="feedback-act-7" class="hidden p-4 rounded-xl text-sm"></div>
+
+        <div class="pt-2">
+          <button type="button" id="check-btn-7" onclick="checkActivity7()"
+            class="px-5 py-2.5 rounded-xl font-bold bg-blue-600 hover:bg-blue-500 text-white shadow transition flex items-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+            <span>Check Answers</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Prev / Next Navigation -->
+      <div class="flex items-center justify-between gap-4">
+        <button type="button" onclick="goToSection(6)" class="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold bg-stone-200 hover:bg-stone-300 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 17l-5-5m0 0l5-5m-5 5h12"></path></svg>
+          <span>Previous: Activity 6</span>
+        </button>
+        <button type="button" onclick="goToSection(8)" class="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold bg-trench-700 hover:bg-trench-600 dark:bg-amber-500 dark:hover:bg-amber-400 text-white dark:text-slate-950 shadow transition">
+          <span>Next: Activity 8 (Syntax)</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"></path></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- ACTIVITY 8: SYNTAX (Letter + Because, But, So)            -->
+    <!-- ========================================================= -->
+    <section id="section-8" class="worksheet-section hidden space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl shadow-md border border-stone-200 dark:border-slate-800 p-6 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 dark:border-slate-800 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-sky-400">Activity 8 of 10 &bull; Primary Source &amp; Conjunctions</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white mt-0.5">Activity 8: Syntax (Because, But, So)</h2>
+          </div>
+          <span id="badge-act-8" class="px-3 py-1 rounded-full text-xs font-bold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Not Checked</span>
+        </div>
+
+        <!-- Primary Source Letter -->
+        <article class="p-5 sm:p-6 rounded-2xl bg-amber-50/70 dark:bg-slate-800/90 border border-amber-200 dark:border-slate-700 font-serif text-sm sm:text-base leading-relaxed text-slate-800 dark:text-slate-200 space-y-3 shadow-inner">
+          <div class="font-sans border-b border-amber-200 dark:border-slate-700 pb-2 mb-2">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-amber-800 dark:text-amber-300">Primary Source Letter</span>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">Letter written by Wilfred to his mother Susan, 16 January 1917</h3>
+          </div>
+          <p class="font-semibold">16th January 1917</p>
+          <p>My own sweet Mother,</p>
+          <p>
+            I am sorry you have had about 5 days letterless. I hope you had my two letters 'posted' since you wrote your last, which I received tonight. I am bitterly disappointed that I never got one of yours.
+          </p>
+          <p>
+            I can see no excuse for deceiving you about these last four days. I have suffered seventh hell.
+          </p>
+          <p>
+            I have not been at the front.<br>
+            I have been in front of it.<br>
+            I held an advanced post, that is, a "dug-out" in the middle of No Man's Land.
+          </p>
+          <p>
+            We had a march of three miles over shelled road, then nearly three along a flooded trench. After that we came to where the trenches had been blown flat out and had to go over the top. It was of course dark, too dark, and the ground was not mud, not sloppy mud, but an octopus of sucking clay, three, four, and five feet deep, relieved only by craters full of water. Men have been known to drown in them. Many stuck in the mud and only got on by leaving their waders, equipment and in some cases their clothes.
+          </p>
+          <p>
+            High explosives were dropping all around out, and machine guns spluttered every few minutes. But it was so dark that even the German flares did not reveal us.
+          </p>
+          <p>
+            Three quarters dead, I mean each of us three quarters dead, we reached the dug-out, and relieved the wretches therein. I then had to go forth and find another dug-out for a still more advanced post where I left 18 bombers. I was responsible for other posts on the left but there was a junior officer in charge.
+          </p>
+          <p>
+            My dug-out held 25 men tight packed. Water filled it to a depth of 1 or 2 feet, leaving say 4 feet of air.<br>
+            One entrance had been blown in and blocked.<br>
+            So far, the other remained.<br>
+            The Germans knew we were staying there and decided we shouldn't.
+          </p>
+          <p>
+            Those fifty hours were the agony of my happy life.<br>
+            Every ten minutes on Sunday afternoon seemed an hour.<br>
+            I nearly broke down and let myself drown in the water that was now slowly rising over my knees.<br>
+            Towards 6 o'clock, when, I suppose, you would be going to church, the shelling grew less intense and less accurate: so that I was mercifully helped to do my duty and crawl, wade, climb and flounder over No Man's Land to visit my other post. It took me half an hour to move about 150 yards.
+          </p>
+        </article>
+
+        <!-- Syntax Task: Because, But, So -->
+        <div class="space-y-4 pt-2">
+          <div class="p-3.5 rounded-xl bg-trench-50 dark:bg-slate-800 border border-trench-200 dark:border-slate-700">
+            <p class="text-sm font-bold text-slate-900 dark:text-white">
+              Task: Finish the sentence using <span class="text-blue-600 dark:text-sky-400 underline">because</span> (explains why), <span class="text-amber-600 dark:text-amber-400 underline">but</span> (shows contrast/surprise), and <span class="text-emerald-600 dark:text-emerald-400 underline">so</span> (shows result/consequence). End each sentence with proper punctuation.
+            </p>
+          </div>
+          <div id="syntax-sentences-container" class="space-y-4"></div>
+        </div>
+
+        <div id="feedback-act-8" class="hidden p-4 rounded-xl text-sm"></div>
+
+        <div class="pt-2">
+          <button type="button" id="check-btn-8" onclick="checkActivity8()"
+            class="px-5 py-2.5 rounded-xl font-bold bg-blue-600 hover:bg-blue-500 text-white shadow transition flex items-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+            <span>Check Answers</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Prev / Next Navigation -->
+      <div class="flex items-center justify-between gap-4">
+        <button type="button" onclick="goToSection(7)" class="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold bg-stone-200 hover:bg-stone-300 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 17l-5-5m0 0l5-5m-5 5h12"></path></svg>
+          <span>Previous: Activity 7</span>
+        </button>
+        <button type="button" onclick="goToSection(9)" class="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold bg-trench-700 hover:bg-trench-600 dark:bg-amber-500 dark:hover:bg-amber-400 text-white dark:text-slate-950 shadow transition">
+          <span>Next: Activity 9 (Morphology)</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"></path></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- ACTIVITY 9: MORPHOLOGY ("Dulce et Decorum Est")           -->
+    <!-- ========================================================= -->
+    <section id="section-9" class="worksheet-section hidden space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl shadow-md border border-stone-200 dark:border-slate-800 p-6 space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 dark:border-slate-800 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-sky-400">Activity 9 of 10 &bull; Poem Breakdown, Meaning &amp; Morphology</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white mt-0.5">Activity 9: Morphology — "Dulce et Decorum Est"</h2>
+          </div>
+          <span id="badge-act-9" class="px-3 py-1 rounded-full text-xs font-bold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Not Checked</span>
+        </div>
+
+        <!-- Latin Title Explanation Box -->
+        <div class="p-5 rounded-2xl bg-trench-50 dark:bg-slate-800 border border-trench-200 dark:border-slate-700 space-y-2">
+          <h3 class="text-lg font-extrabold text-trench-900 dark:text-amber-400">
+            Dulce et Decorum Est <span class="text-sm font-semibold text-slate-600 dark:text-slate-300">BY WILFRED OWEN</span>
+          </h3>
+          <p class="text-sm sm:text-base text-slate-800 dark:text-slate-200 leading-relaxed">
+            The title is in Latin and originates from the Roman poet Horace and in full should be <strong>“Dulce et decorum est pro patria mori”</strong>.
+            It translates to <strong>“it is sweet and honourable to die for one's country”</strong>.
+            The title is used <strong>ironically</strong> – Owen was against the idea of a pointless war which was never really expressed in poetry, and so he purposefully separated the phrase into two sections. People reading the title would assume the poem would be about the heroism and bravery of war, but in fact is about the brutal realities.
+          </p>
+        </div>
+
+        <!-- Stanza 1: Two-Column Table -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 rounded-2xl border border-stone-300 dark:border-slate-700 overflow-hidden">
+          <div class="p-5 bg-stone-50 dark:bg-slate-950 font-serif text-sm sm:text-base leading-relaxed text-slate-900 dark:text-slate-100 border-b lg:border-b-0 lg:border-r border-stone-300 dark:border-slate-700">
+            <span class="font-sans text-xs font-extrabold uppercase tracking-wider text-blue-600 dark:text-sky-400 block mb-2">Stanza 1 (Original Poem)</span>
+            <p>
+              Bent double, like old beggars under sacks,<br>
+              Knock-kneed, coughing like hags, we cursed through sludge,<br>
+              Till on the haunting flares we turned our backs,<br>
+              And towards our distant rest began to trudge.<br>
+              Men marched asleep. Many had lost their boots,<br>
+              But limped on, blood-shod. All went lame; all blind;<br>
+              Drunk with fatigue; deaf even to the hoots<br>
+              Of gas-shells dropping softly behind.
+            </p>
+          </div>
+          <div class="p-5 bg-white dark:bg-slate-900 text-sm leading-relaxed text-slate-800 dark:text-slate-200 space-y-3">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-700 dark:text-emerald-400 block">Simple Explanation &amp; Vocabulary</span>
+            <p>
+              <strong>What it means:</strong> The young soldiers are so exhausted and injured that they look like sick, elderly beggars. They slowly drag themselves through deep mud away from the battlefield. Many have lost their boots and walk with bleeding feet. Because they are half-asleep from exhaustion, they do not even hear poison gas shells landing quietly behind them.
+            </p>
+            <div class="pt-1">
+              <strong class="text-slate-900 dark:text-white">Complicated Vocabulary &amp; Word Parts:</strong>
+              <ul class="list-disc pl-5 mt-1 space-y-1 text-xs sm:text-sm">
+                <li><strong>Sludge:</strong> Thick, wet, heavy mud.</li>
+                <li><strong>Haunting (<em>haunt</em> + suffix <em>-ing</em>):</strong> Eerie, unforgettable, or frightening; flares that stay in the soldiers' minds.</li>
+                <li><strong>Trudge:</strong> To walk slowly and heavily because of exhaustion.</li>
+                <li><strong>Blood-shod (compound word: <em>blood</em> + <em>shod</em>):</strong> Wearing dried blood instead of shoes (<em>shod</em> means wearing footwear).</li>
+                <li><strong>Fatigue:</strong> Extreme physical and mental tiredness.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stanza 2: Two-Column Table -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 rounded-2xl border border-stone-300 dark:border-slate-700 overflow-hidden">
+          <div class="p-5 bg-stone-50 dark:bg-slate-950 font-serif text-sm sm:text-base leading-relaxed text-slate-900 dark:text-slate-100 border-b lg:border-b-0 lg:border-r border-stone-300 dark:border-slate-700">
+            <span class="font-sans text-xs font-extrabold uppercase tracking-wider text-blue-600 dark:text-sky-400 block mb-2">Stanza 2 (Original Poem)</span>
+            <p>
+              Gas! GAS! Quick, boys!—An ecstasy of fumbling<br>
+              Fitting the clumsy helmets just in time,<br>
+              But someone still was yelling out and stumbling<br>
+              And flound’ring like a man in fire or lime.—<br>
+              Dim through the misty panes and thick green light,<br>
+              As under a green sea, I saw him drowning.<br>
+              In all my dreams before my helpless sight,<br>
+              He plunges at me, guttering, choking, drowning.
+            </p>
+          </div>
+          <div class="p-5 bg-white dark:bg-slate-900 text-sm leading-relaxed text-slate-800 dark:text-slate-200 space-y-3">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-700 dark:text-emerald-400 block">Simple Explanation &amp; Vocabulary</span>
+            <p>
+              <strong>What it means:</strong> Suddenly, someone shouts a warning about a poison gas attack. The soldiers panic and rush to put on their awkward gas masks. One soldier is too slow; he breathes in the toxic chlorine gas and collapses, suffocating as if he were burning in fire or drowning underwater. The speaker is traumatized and still sees this dying soldier in his nightmares.
+            </p>
+            <div class="pt-1">
+              <strong class="text-slate-900 dark:text-white">Complicated Vocabulary &amp; Word Parts:</strong>
+              <ul class="list-disc pl-5 mt-1 space-y-1 text-xs sm:text-sm">
+                <li><strong>Ecstasy of fumbling:</strong> Here, <em>ecstasy</em> means an overwhelming frenzy or panic as soldiers clumsily struggle (<em>fumble</em>) with their masks.</li>
+                <li><strong>Flound’ring (<em>flounder</em> + <em>-ing</em>):</strong> Struggling helplessly and awkwardly to move or stay upright.</li>
+                <li><strong>Lime:</strong> Quicklime, a burning chemical substance that destroys skin.</li>
+                <li><strong>Misty panes:</strong> The foggy glass eyepieces of the soldier's gas mask.</li>
+                <li><strong>Guttering:</strong> Making a bubbling, gurgling sound in the throat while struggling to breathe (like a candle flame about to go out).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stanza 3: Two-Column Table -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 rounded-2xl border border-stone-300 dark:border-slate-700 overflow-hidden">
+          <div class="p-5 bg-stone-50 dark:bg-slate-950 font-serif text-sm sm:text-base leading-relaxed text-slate-900 dark:text-slate-100 border-b lg:border-b-0 lg:border-r border-stone-300 dark:border-slate-700">
+            <span class="font-sans text-xs font-extrabold uppercase tracking-wider text-blue-600 dark:text-sky-400 block mb-2">Stanza 3 (Original Poem)</span>
+            <p>
+              If in some smothering dreams, you too could pace<br>
+              Behind the wagon that we flung him in,<br>
+              And watch the white eyes writhing in his face,<br>
+              His hanging face, like a devil’s sick of sin;<br>
+              If you could hear, at every jolt, the blood<br>
+              Come gargling from the froth-corrupted lungs,<br>
+              Obscene as cancer, bitter as the cud<br>
+              Of vile, incurable sores on innocent tongues,—<br>
+              My friend, you would not tell with such high zest<br>
+              To children ardent for some desperate glory,<br>
+              The old Lie: Dulce et decorum est<br>
+              Pro patria mori.
+            </p>
+          </div>
+          <div class="p-5 bg-white dark:bg-slate-900 text-sm leading-relaxed text-slate-800 dark:text-slate-200 space-y-3">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-700 dark:text-emerald-400 block">Simple Explanation &amp; Vocabulary</span>
+            <p>
+              <strong>What it means:</strong> Owen speaks directly to people back home who encourage young boys to enlist. He says that if they could walk behind the wagon carrying the dying soldier, see his twisted face, and hear blood bubbling up from his destroyed lungs, they would stop repeating the "old Lie" that dying in war is sweet and glorious.
+            </p>
+            <div class="pt-1">
+              <strong class="text-slate-900 dark:text-white">Complicated Vocabulary &amp; Word Parts:</strong>
+              <ul class="list-disc pl-5 mt-1 space-y-1 text-xs sm:text-sm">
+                <li><strong>Smothering:</strong> Suffocating; making it hard to breathe.</li>
+                <li><strong>Writhing:</strong> Twisting or rolling around in severe pain.</li>
+                <li><strong>Froth-corrupted (<em>froth</em> + <em>corrupt</em> + <em>-ed</em>):</strong> Lungs ruined and filled with bloody foam caused by poison gas.</li>
+                <li><strong>Obscene / Vile:</strong> Disgusting, shocking, and morally offensive.</li>
+                <li><strong>Incurable (prefix <em>in-</em> [not] + root <em>cure</em> + suffix <em>-able</em>):</strong> Impossible to heal or cure.</li>
+                <li><strong>Zest / Ardent:</strong> <em>Zest</em> means great enthusiasm; <em>ardent</em> means passionate and eager.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Morphology Check Questions -->
+        <div class="pt-3 border-t border-stone-200 dark:border-slate-800 space-y-4">
+          <h3 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+            Morphology &amp; Word Structure Check
+          </h3>
+          <div id="morphology-questions-container" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </div>
+
+        <div id="feedback-act-9" class="hidden p-4 rounded-xl text-sm"></div>
+
+        <div class="pt-2">
+          <button type="button" id="check-btn-9" onclick="checkActivity9()"
+            class="px-5 py-2.5 rounded-xl font-bold bg-blue-600 hover:bg-blue-500 text-white shadow transition flex items-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+            <span>Check Answers</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Prev / Next Navigation -->
+      <div class="flex items-center justify-between gap-4">
+        <button type="button" onclick="goToSection(8)" class="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold bg-stone-200 hover:bg-stone-300 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 17l-5-5m0 0l5-5m-5 5h12"></path></svg>
+          <span>Previous: Activity 8</span>
+        </button>
+        <button type="button" onclick="goToSection(10)" class="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold bg-trench-700 hover:bg-trench-600 dark:bg-amber-500 dark:hover:bg-amber-400 text-white dark:text-slate-950 shadow transition">
+          <span>Next: Activity 10 (Writing Essay)</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"></path></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- ACTIVITY 10: WRITING (Opinion Essay >= 150 Words)         -->
+    <!-- ========================================================= -->
+    <section id="section-10" class="worksheet-section hidden space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl shadow-md border border-stone-200 dark:border-slate-800 p-6 space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 dark:border-slate-800 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-sky-400">Activity 10 of 10 &bull; Final Opinion Essay</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white mt-0.5">Activity 10: Writing — Opinion Essay</h2>
+          </div>
+          <span id="badge-act-10" class="px-3 py-1 rounded-full text-xs font-bold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Not Checked</span>
+        </div>
+
+        <p class="text-base font-medium text-slate-800 dark:text-slate-200">
+          Write an <strong>opinion essay of at least 150 words</strong> about Wilfred Owen and his beliefs on whether war is heroic or futile. Use the sample text, advanced vocabulary, and sentence stems below to guide your writing.
+        </p>
+
+        <!-- Sample Text (CEFR B2 Level) -->
+        <details class="group rounded-2xl bg-trench-50 dark:bg-slate-800/90 border border-trench-200 dark:border-slate-700 overflow-hidden" open>
+          <summary class="px-5 py-3.5 font-extrabold text-sm sm:text-base text-trench-900 dark:text-amber-400 cursor-pointer flex items-center justify-between select-none">
+            <span>Sample Opinion Essay (CEFR B2 Level)</span>
+            <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">(Click to toggle)</span>
+          </summary>
+          <div class="px-5 pb-5 pt-1 text-sm sm:text-base text-slate-800 dark:text-slate-200 leading-relaxed space-y-3 border-t border-trench-200/70 dark:border-slate-700">
+            <p>
+              In my opinion, Wilfred Owen effectively proved that modern warfare is futile rather than heroic. Before serving on the Western Front, many young men believed romanticized propaganda claiming that dying for one’s country was noble. However, Owen’s direct experience of trench life and gas attacks shattered this illusion and replaced it with deep disillusionment.
+            </p>
+            <p>
+              First, Owen used visceral imagery in poems like "Dulce et Decorum Est" to expose the physical atrocity of combat. Instead of describing brave knights, he portrayed exhausted soldiers trudging through mud and choking on poison gas. Second, his letters and poetry reveal the severe psychological trauma, known as shellshock, that haunted survivors long after battle ended. Although Owen demonstrated immense camaraderie and personal courage by returning to lead his men, he refused to glorify bloodshed.
+            </p>
+            <p>
+              In conclusion, Wilfred Owen’s literary testimony remains essential today because it prioritizes human conscience over false patriotism. By telling the unvarnished truth about war’s devastating cost, he challenged future generations to seek peace.
+            </p>
+          </div>
+        </details>
+
+        <!-- 15 Advanced Vocabulary Words & Definitions -->
+        <div class="space-y-2.5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white">
+              15 Advanced Vocabulary Words &amp; Definitions <span class="text-xs font-normal text-slate-500 dark:text-slate-400">(Click any word to insert it into your essay)</span>
+            </h3>
+            <span id="vocab-used-badge" class="text-xs font-bold px-2.5 py-1 rounded-full bg-purple-100 dark:bg-purple-900/50 text-purple-800 dark:text-purple-300">
+              Advanced Words Used: 0 / 15
+            </span>
+          </div>
+          <div id="essay-vocab-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5"></div>
+        </div>
+
+        <!-- Sentence Stems -->
+        <div class="p-4 rounded-2xl bg-sky-50 dark:bg-sky-950/30 border border-sky-200 dark:border-sky-800/60 space-y-2">
+          <h3 class="text-sm font-extrabold uppercase tracking-wider text-sky-900 dark:text-sky-300">Helpful Sentence Stems</h3>
+          <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs sm:text-sm text-slate-800 dark:text-slate-200">
+            <li class="p-2 rounded-lg bg-white/80 dark:bg-slate-900/70"><strong>Introduction:</strong> "In my opinion, Wilfred Owen’s poetry demonstrates that war is..."</li>
+            <li class="p-2 rounded-lg bg-white/80 dark:bg-slate-900/70"><strong>Point 1:</strong> "One major reason Owen rejected traditional war propaganda is that..."</li>
+            <li class="p-2 rounded-lg bg-white/80 dark:bg-slate-900/70"><strong>Evidence:</strong> "For example, in 'Dulce et Decorum Est,' Owen describes..."</li>
+            <li class="p-2 rounded-lg bg-white/80 dark:bg-slate-900/70"><strong>Counterargument:</strong> "Although some people argue that military sacrifice is heroic, Owen believed..."</li>
+            <li class="p-2 rounded-lg bg-white/80 dark:bg-slate-900/70"><strong>Analysis:</strong> "This vivid imagery reveals the true psychological and physical cost of..."</li>
+            <li class="p-2 rounded-lg bg-white/80 dark:bg-slate-900/70"><strong>Conclusion:</strong> "In conclusion, Wilfred Owen’s legacy teaches readers that..."</li>
+          </ul>
+        </div>
+
+        <!-- Essay Writing Area -->
+        <div>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+            <label for="act10-essay" class="text-sm font-bold text-slate-800 dark:text-slate-200">
+              Your Opinion Essay (Minimum 150 Words):
+            </label>
+            <span id="act10-word-count" class="text-xs font-bold px-3 py-1 rounded-full bg-blue-100 dark:bg-sky-900/50 text-blue-800 dark:text-sky-300">
+              Word Count: 0 / 150 words
+            </span>
+          </div>
+          <textarea id="act10-essay" rows="11" oninput="updateEssayStats()"
+            placeholder="Write your opinion essay (at least 150 words) discussing Wilfred Owen and whether war is heroic or futile..."
+            class="shiny-blue-box w-full p-4 rounded-xl bg-white dark:bg-slate-800 text-slate-900 dark:text-white text-sm sm:text-base leading-relaxed"></textarea>
+        </div>
+
+        <!-- Detailed Grammar, Spelling & Mechanics Report -->
+        <div id="feedback-act-10" class="hidden p-5 rounded-2xl text-sm space-y-3"></div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+          <button type="button" id="check-btn-10" onclick="checkActivity10()"
+            class="px-5 py-2.5 rounded-xl font-bold bg-blue-600 hover:bg-blue-500 text-white shadow transition flex items-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+            <span>Check Essay &amp; Mechanics</span>
+          </button>
+
+          <button type="button" onclick="submitWorksheet()"
+            class="px-6 py-3 rounded-xl font-extrabold bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 shadow-lg transition flex items-center gap-2">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            <span>Submit Worksheet &amp; View Results</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Prev Navigation -->
+      <div class="flex items-center justify-between gap-4">
+        <button type="button" onclick="goToSection(9)" class="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold bg-stone-200 hover:bg-stone-300 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 17l-5-5m0 0l5-5m-5 5h12"></path></svg>
+          <span>Previous: Activity 9</span>
+        </button>
+        <button type="button" onclick="submitWorksheet()" class="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold bg-emerald-600 hover:bg-emerald-500 text-white shadow transition">
+          <span>Go to Results Dashboard</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"></path></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- SECTION 11: RESULTS DASHBOARD & ANALYTICS                 -->
+    <!-- ========================================================= -->
+    <section id="results-section" class="worksheet-section hidden space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl shadow-xl border border-stone-200 dark:border-slate-800 overflow-hidden">
+        <!-- Results Banner -->
+        <div class="bg-gradient-to-r from-indigo-700 via-blue-700 to-emerald-600 px-6 py-6 text-white">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-amber-300">Official Performance Report</span>
+              <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">Mr. Rocha’s English Class: Results</h2>
+              <p class="text-sm text-blue-100 mt-1" id="res-student-meta">Student: Guest Student &bull; Date: Not Selected</p>
+            </div>
+            <div class="flex items-center gap-3 no-print">
+              <button type="button" onclick="printResults()"
+                class="px-5 py-3 rounded-xl font-extrabold bg-white text-slate-900 hover:bg-amber-300 shadow-lg transition flex items-center gap-2">
+                <svg class="w-5 h-5 text-blue-700" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path>
+                </svg>
+                <span>Print Results</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-6 space-y-8">
+          <!-- Top Summary KPI Cards -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 page-break-avoid">
+            <div class="p-5 rounded-2xl bg-gradient-to-br from-blue-500 to-indigo-600 text-white shadow-md">
+              <div class="text-xs font-bold uppercase tracking-wider opacity-90">Overall Score</div>
+              <div class="text-3xl sm:text-4xl font-extrabold mt-1" id="res-overall-percent">0%</div>
+              <div class="text-xs mt-1 opacity-90" id="res-overall-points">0 / 100 Total Points</div>
+            </div>
+            <div class="p-5 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 text-white shadow-md">
+              <div class="text-xs font-bold uppercase tracking-wider opacity-90">Activities Checked</div>
+              <div class="text-3xl sm:text-4xl font-extrabold mt-1" id="res-completed-count">0 / 10</div>
+              <div class="text-xs mt-1 opacity-90">Completed &amp; Evaluated</div>
+            </div>
+            <div class="p-5 rounded-2xl bg-gradient-to-br from-amber-500 to-orange-600 text-white shadow-md">
+              <div class="text-xs font-bold uppercase tracking-wider opacity-90">Mastery Level</div>
+              <div class="text-2xl sm:text-3xl font-extrabold mt-1" id="res-grade-tier">Developing</div>
+              <div class="text-xs mt-1 opacity-90">CEFR &amp; Literary Analysis</div>
+            </div>
+            <div class="p-5 rounded-2xl bg-gradient-to-br from-purple-500 to-pink-600 text-white shadow-md">
+              <div class="text-xs font-bold uppercase tracking-wider opacity-90">Essay Word Count</div>
+              <div class="text-3xl sm:text-4xl font-extrabold mt-1" id="res-essay-words">0</div>
+              <div class="text-xs mt-1 opacity-90">Target: 150+ Words</div>
+            </div>
+          </div>
+
+          <!-- Mr. Rocha's Overall Feedback -->
+          <div class="p-5 rounded-2xl bg-amber-50 dark:bg-slate-800 border-l-4 border-amber-500 space-y-1.5 page-break-avoid">
+            <h3 class="text-base font-extrabold text-amber-900 dark:text-amber-300">Mr. Rocha’s Overall Feedback</h3>
+            <p id="res-teacher-feedback" class="text-sm sm:text-base text-slate-800 dark:text-slate-200 leading-relaxed"></p>
+          </div>
+
+          <!-- Colorful Visual Charts Grid -->
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 page-break-avoid">
+            <!-- Colorful Bar Chart (10 Activities) -->
+            <div class="lg:col-span-2 p-5 rounded-2xl bg-stone-50 dark:bg-slate-800/70 border border-stone-200 dark:border-slate-700">
+              <h3 class="text-base font-extrabold text-slate-900 dark:text-white mb-1">Activity-by-Activity Performance Bar Chart</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mb-3">Percentage score earned across Activities 1 through 10</p>
+              <div class="w-full overflow-x-auto">
+                <canvas id="results-bar-chart" width="640" height="280" class="w-full h-auto block"></canvas>
+              </div>
+            </div>
+
+            <!-- Colorful Doughnut Chart (Overall Breakdown) -->
+            <div class="p-5 rounded-2xl bg-stone-50 dark:bg-slate-800/70 border border-stone-200 dark:border-slate-700 flex flex-col justify-between">
+              <div>
+                <h3 class="text-base font-extrabold text-slate-900 dark:text-white mb-1">Score Distribution</h3>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mb-3">Earned vs. Missed / Unchecked Points</p>
+              </div>
+              <canvas id="results-donut-chart" width="260" height="220" class="mx-auto block"></canvas>
+              <div id="donut-legend" class="mt-3 flex flex-wrap justify-center gap-3 text-xs font-bold"></div>
+            </div>
+          </div>
+
+          <!-- Colorful Skill Domain Horizontal Progress Bars -->
+          <div class="p-5 rounded-2xl bg-stone-50 dark:bg-slate-800/70 border border-stone-200 dark:border-slate-700 space-y-4 page-break-avoid">
+            <h3 class="text-base font-extrabold text-slate-900 dark:text-white">Skill Domain Breakdown</h3>
+            <div id="skill-bars-container" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+          </div>
+
+          <!-- Detailed Table of All 10 Activities -->
+          <div class="space-y-3 page-break-avoid">
+            <h3 class="text-base font-extrabold text-slate-900 dark:text-white">Detailed Activity Breakdown</h3>
+            <div class="overflow-x-auto rounded-2xl border border-stone-200 dark:border-slate-700">
+              <table class="w-full text-left border-collapse text-sm">
+                <thead>
+                  <tr class="bg-trench-800 dark:bg-slate-800 text-white text-xs uppercase tracking-wider">
+                    <th class="p-3.5">Activity</th>
+                    <th class="p-3.5">Status</th>
+                    <th class="p-3.5">Score</th>
+                    <th class="p-3.5">Diagnostic Summary</th>
+                  </tr>
+                </thead>
+                <tbody id="results-table-body" class="divide-y divide-stone-200 dark:divide-slate-700 bg-white dark:bg-slate-900"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- 8 Specific Recommendations -->
+          <div class="p-5 sm:p-6 rounded-2xl bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 dark:from-slate-800 dark:via-slate-800 dark:to-slate-900 border-2 border-blue-300 dark:border-sky-700 space-y-4 page-break-avoid">
+            <div class="flex items-center gap-2.5">
+              <span class="p-2 rounded-xl bg-blue-600 text-white">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+              </span>
+              <div>
+                <h3 class="text-lg font-extrabold text-slate-900 dark:text-white">8 Personalized Recommendations for You</h3>
+                <p class="text-xs text-slate-600 dark:text-slate-400">Tailored directly to your worksheet answers and activity scores</p>
+              </div>
+            </div>
+            <ol id="recommendations-list" class="grid grid-cols-1 md:grid-cols-2 gap-3"></ol>
+          </div>
+
+          <!-- Bottom Actions -->
+          <div class="no-print flex flex-wrap items-center justify-between gap-4 pt-2">
+            <button type="button" onclick="goToSection(10)" class="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold bg-stone-200 hover:bg-stone-300 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 transition">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 17l-5-5m0 0l5-5m-5 5h12"></path></svg>
+              <span>Back to Activity 10</span>
+            </button>
+            <button type="button" onclick="printResults()" class="flex items-center gap-2 px-6 py-3 rounded-xl font-extrabold bg-blue-600 hover:bg-blue-500 text-white shadow-lg transition">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>
+              <span>Print Results</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Custom Non-Blocking Toast / Modal Notification (Replaces alert()) -->
+  <div id="toast-banner" class="no-print fixed bottom-5 right-5 z-50 hidden max-w-sm bg-slate-900 dark:bg-slate-800 text-white px-4 py-3 rounded-2xl shadow-2xl border border-sky-400/50 flex items-center gap-3 transition-all">
+    <span id="toast-icon" class="text-amber-400 shrink-0">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+    </span>
+    <span id="toast-message" class="text-xs sm:text-sm font-medium"></span>
+  </div>
+
+  <script>
+    /* =========================================================================
+       STATE & DATA DEFINITIONS
+    ========================================================================= */
+    const SECTIONS = [
+      { id: 0, label: 'Intro' },
+      { id: 1, label: '1. Video' },
+      { id: 2, label: '2. Comic' },
+      { id: 3, label: '3. Dialogue' },
+      { id: 4, label: '4. Vocab' },
+      { id: 5, label: '5. Dictation' },
+      { id: 6, label: '6. Puzzle' },
+      { id: 7, label: '7. Reading' },
+      { id: 8, label: '8. Syntax' },
+      { id: 9, label: '9. Morphology' },
+      { id: 10, label: '10. Essay' },
+      { id: 11, label: 'Results' }
+    ];
+
+    const state = {
+      currentSection: 0,
+      selectedDate: '',
+      checked: {},
+      scores: {
+        1: 0, 2: 0, 3: 0, 4: 0, 5: 0,
+        6: 0, 7: 0, 8: 0, 9: 0, 10: 0
+      },
+      summaries: {
+        1: 'Not checked yet.',
+        2: 'Not checked yet.',
+        3: 'Not checked yet.',
+        4: 'Not checked yet.',
+        5: 'Not checked yet.',
+        6: 'Not checked yet.',
+        7: 'Not checked yet.',
+        8: 'Not checked yet.',
+        9: 'Not checked yet.',
+        10: 'Not checked yet.'
+      },
+      essayWordCount: 0,
+      essayIssues: []
+    };
+
+    /* Activity 3: 16-Line A2 CEFR Dialogue (8 exchanges, 1 unambiguous reply each) */
+    const CONVERSATION_EXCHANGES = [
+      {
+        id: 'ex1',
+        personA: "Good evening, Thomas. What is that small notebook you are reading by candlelight?",
+        personB: "Hello, Arthur. It is a book of poems written by our lieutenant, Wilfred Owen."
+      },
+      {
+        id: 'ex2',
+        personA: "Really? Does he write about heroic battles and winning medals?",
+        personB: "No, he does not. He writes about the cold mud, the loud shells, and our daily fear."
+      },
+      {
+        id: 'ex3',
+        personA: "Why does he describe such sad and frightening things in his poems?",
+        personB: "Because he wants people back home in England to know the real truth about this war."
+      },
+      {
+        id: 'ex4',
+        personA: "Do the newspapers in London tell families what life in the trenches is really like?",
+        personB: "Not at all! The newspapers only print happy stories and say that dying here is sweet."
+      },
+      {
+        id: 'ex5',
+        personA: "Which poem in his notebook is your favorite so far?",
+        personB: "I like 'Dulce et Decorum Est' the most, even though the gas attack scene is very scary."
+      },
+      {
+        id: 'ex6',
+        personA: "I remember that gas attack last winter. Did Wilfred Owen survive it safely?",
+        personB: "Yes, he survived, but he suffered from terrible shellshock and went to a hospital in Scotland."
+      },
+      {
+        id: 'ex7',
+        personA: "Then why did he come back to France if he was already safe in Scotland?",
+        personB: "He returned because he felt responsible for us and wanted to help his fellow soldiers."
+      },
+      {
+        id: 'ex8',
+        personA: "He is a very brave officer. Do you think people will still read his poems after the war ends?",
+        personB: "I am certain they will, Arthur. His words will always remind the world that war is futile."
+      }
+    ];
+    let shuffledPersonB = [];
+
+    /* Activity 5: Dictation Answer Key */
+    const DICTATION_ITEMS = [
+      "Dulce et Decorum Est is a poem by Wilfred Owen about the horrors of war.",
+      "The poem describes tired soldiers marching through mud.",
+      "The soldiers are suddenly attacked with poisonous gas.",
+      "One soldier cannot put on his gas mask in time.",
+      "The speaker watches the soldier suffer and die.",
+      "Owen uses strong images to show the pain of war.",
+      "The poem challenges the idea that dying in war is always honorable.",
+      "Wilfred Owen wanted readers to understand the true cost of battle."
+    ];
+
+    /* Activity 7: Reading Comprehension Multiple Choice Questions */
+    const READING_MC_QUESTIONS = [
+      {
+        q: "1. Where was Wilfred Owen born and what work did he do in France in 1913?",
+        options: [
+          "He was born in Edinburgh and worked as a hospital doctor.",
+          "He was born in Oswestry, Shropshire, and worked in France as a language tutor.",
+          "He was born in Manchester and served as a military journalist."
+        ],
+        correct: 1
+      },
+      {
+        q: "2. Why was Owen evacuated from the Western Front to Craiglockhart War Hospital in June 1917?",
+        options: [
+          "He was diagnosed with shellshock after experiencing heavy fighting.",
+          "He was promoted to general and sent to train new recruits.",
+          "He returned to publish his first collection of war poems."
+        ],
+        correct: 0
+      },
+      {
+        q: "3. How did meeting Siegfried Sassoon at Craiglockhart affect Wilfred Owen?",
+        options: [
+          "Sassoon convinced Owen to stop writing poetry permanently.",
+          "Sassoon encouraged Owen, reviewed his poems, and revolutionised his poetic style.",
+          "Sassoon ordered Owen to leave the Manchester Regiment."
+        ],
+        correct: 1
+      },
+      {
+        q: "4. What happened to Wilfred Owen in October and November 1918?",
+        options: [
+          "He survived the war and moved back to France as a teacher.",
+          "He won the Victoria Cross and retired in London.",
+          "He was awarded the Military Cross in October, but was killed on 4 November 1918 at the Sambre canal."
+        ],
+        correct: 2
+      },
+      {
+        q: "5. When did news of Owen's death reach his parents, and when were his poems published?",
+        options: [
+          "News reached his parents on 11 November (Armistice Day), and his poems were published in 1920.",
+          "News reached his parents in August 1918, and his poems were published in 1917.",
+          "News reached his parents in December 1919, and his poems were published in 1925."
+        ],
+        correct: 0
+      }
+    ];
+
+    /* Activity 8: Syntax Prompts */
+    const SYNTAX_PROMPTS = [
+      { stem: "Owen wrote war poetry because", type: "because", hint: "Give a reason/cause from his trench experience." },
+      { stem: "Owen wrote war poetry but", type: "but", hint: "Show contrast (e.g., he was killed before seeing his fame, or he still returned to lead his men)." },
+      { stem: "Owen wrote war poetry so", type: "so", hint: "Show a result/purpose (e.g., readers at home could understand the truth)." },
+      { stem: "Owen believed that war was futile because", type: "because", hint: "Explain why he saw modern warfare as pointless or destructive." },
+      { stem: "Owen believed that war was futile so", type: "so", hint: "Describe what he did as a result of that belief." },
+      { stem: "Owen believed that war was futile but", type: "but", hint: "Show contrast (e.g., he still felt loyal to his soldiers and returned to the front)." }
+    ];
+
+    /* Activity 9: Morphology Questions */
+    const MORPHOLOGY_QUESTIONS = [
+      {
+        q: "1. In 'blood-shod' (Stanza 1), what does the old root word 'shod' mean?",
+        options: ["Covered in mud", "Wearing shoes or footwear", "Shouting loudly"],
+        correct: 1
+      },
+      {
+        q: "2. Break down the word 'incurable' (Stanza 3: in- + cure + -able). What does it mean?",
+        options: ["Easy to heal quickly", "Able to be cured with medicine", "Not able to be cured or healed"],
+        correct: 2
+      },
+      {
+        q: "3. In 'froth-corrupted lungs' (Stanza 3), what does the adjective 'corrupted' show?",
+        options: ["Damaged, poisoned, and ruined by gas", "Strengthened by fresh air", "Protected by a metal helmet"],
+        correct: 0
+      },
+      {
+        q: "4. Why does Owen use the Latin title 'Dulce et Decorum Est' ironically?",
+        options: [
+          "Because he wanted to prove that Roman soldiers were cowardly.",
+          "Because the poem exposes horrific suffering, contrasting sharply with the title's claim that dying in war is 'sweet and honourable'.",
+          "Because he believed nobody in England could read Latin."
+        ],
+        correct: 1
+      }
+    ];
+
+    /* Activity 10: 15 Advanced Vocabulary Words */
+    const ESSAY_VOCAB = [
+      { word: "futility", def: "Complete pointlessness or lack of useful result." },
+      { word: "disillusionment", def: "Disappointment after discovering something is not as noble as believed." },
+      { word: "propaganda", def: "Biased information used to promote a political cause or war effort." },
+      { word: "atrocity", def: "An extremely cruel, violent, or shocking act during war." },
+      { word: "romanticize", def: "To make something seem more glamorous or heroic than it really is." },
+      { word: "visceral", def: "Deeply emotional and physical rather than purely intellectual." },
+      { word: "trauma", def: "Severe psychological shock caused by a terrifying experience." },
+      { word: "camaraderie", def: "Mutual trust and friendship among people sharing hardship." },
+      { word: "poignant", def: "Evoking a keen sense of sadness or regret." },
+      { word: "relentless", def: "Continuing without pause, mercy, or relief." },
+      { word: "dehumanizing", def: "Depriving people of human dignity and individuality." },
+      { word: "testimony", def: "First-hand evidence or proof based on personal experience." },
+      { word: "patriotism", def: "Devotion to and vigorous support for one's country." },
+      { word: "conscience", def: "A person's moral sense of right and wrong." },
+      { word: "sacrifice", def: "Giving up something valued, including life, for a cause." }
+    ];
+
+    /* =========================================================================
+       INITIALIZATION
+    ========================================================================= */
+    window.addEventListener('DOMContentLoaded', () => {
+      buildSectionNavPills();
+      initCalendarDropdown();
+      initActivity3Dialogue();
+      initActivity4Inputs();
+      initActivity5Dictation();
+      initActivity6Puzzle();
+      initActivity7Reading();
+      initActivity8Syntax();
+      initActivity9Morphology();
+      initActivity10EssayVocab();
+      updateProgressBar();
+    });
+
+    function showToast(msg) {
+      const banner = document.getElementById('toast-banner');
+      document.getElementById('toast-message').textContent = msg;
+      banner.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        banner.classList.add('hidden');
+      }, 3600);
+    }
+
+    /* =========================================================================
+       DARK / LIGHT THEME TOGGLE
+    ========================================================================= */
+    function toggleTheme() {
+      const htmlEl = document.documentElement;
+      const isDark = htmlEl.classList.toggle('dark');
+      document.getElementById('theme-label').textContent = isDark ? 'Light Mode' : 'Dark Mode';
+      if (state.currentSection === 11) {
+        renderResultsCharts();
+      }
+    }
+
+    /* =========================================================================
+       NAVIGATION & PROGRESS BAR (Scrolls to top on every section change)
+    ========================================================================= */
+    function buildSectionNavPills() {
+      const nav = document.getElementById('section-nav-pills');
+      nav.innerHTML = SECTIONS.map(sec => `
+        <button type="button" id="nav-pill-${sec.id}" onclick="goToSection(${sec.id})"
+          class="px-3 py-1.5 rounded-lg text-xs font-bold whitespace-nowrap transition border ${
+            sec.id === state.currentSection
+              ? 'bg-amber-400 text-slate-950 border-amber-300 shadow'
+              : 'bg-trench-700/70 dark:bg-slate-800 text-trench-100 dark:text-slate-300 border-white/10 hover:bg-trench-600 dark:hover:bg-slate-700'
+          }">
+          ${sec.label}
+        </button>
+      `).join('');
+    }
+
+    function goToSection(sectionId) {
+      state.currentSection = sectionId;
+      document.querySelectorAll('.worksheet-section').forEach(el => el.classList.add('hidden'));
+      const target = sectionId === 11
+        ? document.getElementById('results-section')
+        : document.getElementById(`section-${sectionId}`);
+      if (target) target.classList.remove('hidden');
+
+      buildSectionNavPills();
+      // Scroll smoothly to the very top of the page
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function updateProgressBar() {
+      const checkedCount = Object.keys(state.checked).length;
+      const pct = Math.round((checkedCount / 10) * 100);
+      document.getElementById('progress-label').textContent = `Worksheet Progress: ${checkedCount} of 10 Activities Checked`;
+      document.getElementById('progress-percent').textContent = `${pct}%`;
+      document.getElementById('progress-bar-fill').style.width = `${pct}%`;
+    }
+
+    /* =========================================================================
+       DROPDOWN CALENDAR WIDGET
+    ========================================================================= */
+    let calViewYear = new Date().getFullYear();
+    let calViewMonth = new Date().getMonth();
+    const MONTH_NAMES = [
+      'January', 'February', 'March', 'April', 'May', 'June',
+      'July', 'August', 'September', 'October', 'November', 'December'
+    ];
+
+    function initCalendarDropdown() {
+      const monthSel = document.getElementById('cal-month-select');
+      const yearSel = document.getElementById('cal-year-select');
+      monthSel.innerHTML = MONTH_NAMES.map((m, idx) => `<option value="${idx}">${m}</option>`).join('');
+      const currentYr = new Date().getFullYear();
+      let yearsHtml = '';
+      for (let y = currentYr - 5; y <= currentYr + 5; y++) {
+        yearsHtml += `<option value="${y}">${y}</option>`;
+      }
+      yearSel.innerHTML = yearsHtml;
+      renderCalendarDays();
+
+      // Close calendar when clicking outside
+      document.addEventListener('click', (e) => {
+        const wrapper = document.getElementById('calendar-wrapper');
+        if (wrapper && !wrapper.contains(e.target)) {
+          closeCalendarDropdown();
+        }
+      });
+    }
+
+    function toggleCalendarDropdown() {
+      const dd = document.getElementById('calendar-dropdown');
+      dd.classList.toggle('hidden');
+      renderCalendarDays();
+    }
+
+    function closeCalendarDropdown() {
+      document.getElementById('calendar-dropdown').classList.add('hidden');
+    }
+
+    function changeCalMonth(delta) {
+      calViewMonth += delta;
+      if (calViewMonth < 0) {
+        calViewMonth = 11;
+        calViewYear--;
+      } else if (calViewMonth > 11) {
+        calViewMonth = 0;
+        calViewYear++;
+      }
+      renderCalendarDays();
+    }
+
+    function jumpCalDate() {
+      calViewMonth = parseInt(document.getElementById('cal-month-select').value, 10);
+      calViewYear = parseInt(document.getElementById('cal-year-select').value, 10);
+      renderCalendarDays();
+    }
+
+    function renderCalendarDays() {
+      document.getElementById('cal-month-select').value = calViewMonth;
+      document.getElementById('cal-year-select').value = calViewYear;
+
+      const firstDay = new Date(calViewYear, calViewMonth, 1).getDay();
+      const daysInMonth = new Date(calViewYear, calViewMonth + 1, 0).getDate();
+      const grid = document.getElementById('cal-days-grid');
+
+      let html = '';
+      for (let i = 0; i < firstDay; i++) {
+        html += `<span></span>`;
+      }
+      for (let d = 1; d <= daysInMonth; d++) {
+        const formatted = `${MONTH_NAMES[calViewMonth]} ${d}, ${calViewYear}`;
+        const isSelected = state.selectedDate === formatted;
+        html += `
+          <button type="button" onclick="pickCalDate('${formatted}')"
+            class="py-1.5 rounded-lg font-semibold transition ${
+              isSelected
+                ? 'bg-blue-600 text-white shadow'
+                : 'hover:bg-blue-100 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100'
+            }">
+            ${d}
+          </button>
+        `;
+      }
+      grid.innerHTML = html;
+    }
+
+    function pickCalDate(formattedDate) {
+      state.selectedDate = formattedDate;
+      const label = document.getElementById('selected-date-text');
+      label.textContent = formattedDate;
+      label.classList.remove('text-slate-500', 'dark:text-slate-400');
+      label.classList.add('text-slate-900', 'dark:text-white', 'font-bold');
+      closeCalendarDropdown();
+    }
+
+    function selectTodayDate() {
+      const now = new Date();
+      calViewYear = now.getFullYear();
+      calViewMonth = now.getMonth();
+      pickCalDate(`${MONTH_NAMES[calViewMonth]} ${now.getDate()}, ${calViewYear}`);
+    }
+
+    /* =========================================================================
+       HELPER: SENTENCE SPLITTING & LOCKING
+    ========================================================================= */
+    function countValidSentences(text) {
+      const cleaned = text.trim();
+      if (!cleaned) return [];
+      // Split on terminal punctuation followed by whitespace or end of string
+      const rawSentences = cleaned.split(/(?<=[.!?])\s+/).map(s => s.trim()).filter(Boolean);
+      return rawSentences.filter(s => s.split(/\s+/).length >= 3 && /[.!?]$/.test(s));
+    }
+
+    function updateSentenceCounter(textareaId, counterId, target) {
+      const val = document.getElementById(textareaId).value;
+      const valid = countValidSentences(val);
+      document.getElementById(counterId).textContent = `Sentences detected: ${valid.length} / ${target}`;
+    }
+
+    function lockInputsInSection(sectionNum) {
+      const sec = document.getElementById(`section-${sectionNum}`);
+      if (!sec) return;
+      sec.querySelectorAll('input, textarea, select').forEach(el => {
+        el.disabled = true;
+        el.classList.add('locked-input');
+      });
+      const checkBtn = document.getElementById(`check-btn-${sectionNum}`);
+      if (checkBtn) {
+        checkBtn.disabled = true;
+        checkBtn.classList.add('opacity-50', 'cursor-not-allowed');
+        checkBtn.innerHTML = `<span>Answers Checked &amp; Locked</span>`;
+      }
+    }
+
+    function setActivityBadge(actNum, scorePct) {
+      const badge = document.getElementById(`badge-act-${actNum}`);
+      if (!badge) return;
+      badge.textContent = `Checked: ${scorePct}%`;
+      badge.className = scorePct >= 70
+        ? 'px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 dark:bg-emerald-900/60 text-emerald-800 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700'
+        : 'px-3 py-1 rounded-full text-xs font-bold bg-amber-100 dark:bg-amber-900/60 text-amber-800 dark:text-amber-300 border border-amber-300 dark:border-amber-700';
+    }
+
+    /* =========================================================================
+       ACTIVITY 1: VIDEO DISCUSSION
+    ========================================================================= */
+    function checkActivity1() {
+      if (state.checked[1]) return;
+      const box = document.getElementById('act1-input');
+      const sentences = countValidSentences(box.value);
+      const count = Math.min(sentences.length, 5);
+      const score = Math.round((count / 5) * 100);
+
+      state.checked[1] = true;
+      state.scores[1] = score;
+      state.summaries[1] = `Wrote ${sentences.length} complete sentence(s) (Target: 5).`;
+
+      const fb = document.getElementById('feedback-act-1');
+      fb.classList.remove('hidden');
+      if (sentences.length >= 5) {
+        box.classList.add('answer-correct');
+        fb.className = 'p-4 rounded-xl text-sm bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-300 dark:border-emerald-700 text-emerald-900 dark:text-emerald-200';
+        fb.innerHTML = `<strong>Great work!</strong> You wrote ${sentences.length} complete sentences summarizing Video1 for Mr. Rocha. Your response is now locked.`;
+      } else {
+        box.classList.add('answer-incorrect');
+        fb.className = 'p-4 rounded-xl text-sm bg-rose-50 dark:bg-rose-950/50 border border-rose-300 dark:border-rose-700 text-rose-900 dark:text-rose-200';
+        fb.innerHTML = `<strong>Needs more sentences:</strong> Detected ${sentences.length} complete sentence(s) out of the required 5. Make sure each sentence begins with a capital letter and ends with a period.`;
+      }
+
+      setActivityBadge(1, score);
+      lockInputsInSection(1);
+      updateProgressBar();
+    }
+
+    /* =========================================================================
+       ACTIVITY 2: COMIC
+    ========================================================================= */
+    function checkActivity2() {
+      if (state.checked[2]) return;
+      const box = document.getElementById('act2-input');
+      const sentences = countValidSentences(box.value);
+      const count = Math.min(sentences.length, 5);
+      const score = Math.round((count / 5) * 100);
+
+      state.checked[2] = true;
+      state.scores[2] = score;
+      state.summaries[2] = `Wrote ${sentences.length} complete sentence(s) about Image2 comic.`;
+
+      const fb = document.getElementById('feedback-act-2');
+      fb.classList.remove('hidden');
+      if (sentences.length >= 5) {
+        box.classList.add('answer-correct');
+        fb.className = 'p-4 rounded-xl text-sm bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-300 dark:border-emerald-700 text-emerald-900 dark:text-emerald-200';
+        fb.innerHTML = `<strong>Well done!</strong> You wrote ${sentences.length} complete sentences describing the comic story. Answers locked.`;
+      } else {
+        box.classList.add('answer-incorrect');
+        fb.className = 'p-4 rounded-xl text-sm bg-rose-50 dark:bg-rose-950/50 border border-rose-300 dark:border-rose-700 text-rose-900 dark:text-rose-200';
+        fb.innerHTML = `<strong>Incomplete:</strong> Detected ${sentences.length} complete sentence(s) out of 5 required.`;
+      }
+
+      setActivityBadge(2, score);
+      lockInputsInSection(2);
+      updateProgressBar();
+    }
+
+    /* =========================================================================
+       ACTIVITY 3: CONVERSATION (16 Lines A2, Cross-Out Dropdowns, No Numbers)
+    ========================================================================= */
+    function initActivity3Dialogue() {
+      // Deterministic mix so every load presents mixed unnumbered Person B lines
+      const order = [3, 6, 0, 7, 1, 4, 2, 5];
+      shuffledPersonB = order.map(idx => ({
+        originalIdx: idx,
+        text: CONVERSATION_EXCHANGES[idx].personB
+      }));
+
+      const container = document.getElementById('conversation-container');
+      container.innerHTML = CONVERSATION_EXCHANGES.map((ex, idx) => `
+        <div class="p-4 rounded-2xl bg-stone-50 dark:bg-slate-800/70 border border-stone-200 dark:border-slate-700 space-y-3">
+          <!-- Person A Bubble -->
+          <div class="flex items-start gap-3">
+            <span class="px-2.5 py-1 rounded-lg text-xs font-extrabold bg-trench-700 text-white shrink-0 mt-0.5">
+              Person A
+            </span>
+            <p class="text-sm sm:text-base font-medium text-slate-900 dark:text-white">
+              ${ex.personA}
+            </p>
+          </div>
+
+          <!-- Person B Dropdown (No numbers on Person B's lines) -->
+          <div class="flex flex-col sm:flex-row sm:items-center gap-2 pl-0 sm:pl-6">
+            <span class="px-2.5 py-1 rounded-lg text-xs font-extrabold bg-blue-600 text-white shrink-0 w-fit">
+              Person B
+            </span>
+            <select id="conv-select-${idx}" onchange="updateConversationCrossouts()"
+              class="shiny-blue-box conv-dropdown w-full p-2.5 rounded-xl bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm font-medium">
+              <option value="">-- Select Person B's response --</option>
+              ${shuffledPersonB.map(opt => `
+                <option value="${opt.originalIdx}">${opt.text}</option>
+              `).join('')}
+            </select>
+          </div>
+          <div id="conv-item-fb-${idx}" class="hidden text-xs font-semibold pl-0 sm:pl-6"></div>
+        </div>
+      `).join('');
+    }
+
+    function updateConversationCrossouts() {
+      const selects = Array.from(document.querySelectorAll('.conv-dropdown'));
+      const chosenValues = new Set(selects.map(s => s.value).filter(v => v !== ''));
+
+      selects.forEach(sel => {
+        const myVal = sel.value;
+        Array.from(sel.options).forEach(opt => {
+          if (opt.value === '') return;
+          const baseText = shuffledPersonB.find(o => String(o.originalIdx) === opt.value).text;
+          if (chosenValues.has(opt.value) && opt.value !== myVal) {
+            // Visually cross out in other dropdowns using Unicode combining strikethrough + disabled attribute
+            opt.textContent = `✕ ${strikeText(baseText)}`;
+            opt.disabled = true;
+          } else {
+            opt.textContent = baseText;
+            opt.disabled = false;
+          }
+        });
+      });
+    }
+
+    function strikeText(str) {
+      return str.split('').map(ch => ch + '\u0336').join('');
+    }
+
+    function checkActivity3() {
+      if (state.checked[3]) return;
+      let correctCount = 0;
+
+      CONVERSATION_EXCHANGES.forEach((ex, idx) => {
+        const sel = document.getElementById(`conv-select-${idx}`);
+        const itemFb = document.getElementById(`conv-item-fb-${idx}`);
+        itemFb.classList.remove('hidden');
+
+        if (sel.value === String(idx)) {
+          correctCount++;
+          sel.classList.add('answer-correct');
+          itemFb.className = 'text-xs font-bold text-emerald-700 dark:text-emerald-400 pl-0 sm:pl-6';
+          itemFb.textContent = '✓ Correct match!';
+        } else {
+          sel.classList.add('answer-incorrect');
+          itemFb.className = 'text-xs font-bold text-rose-700 dark:text-rose-400 pl-0 sm:pl-6';
+          itemFb.textContent = `✗ Incorrect. Correct response: "${ex.personB}"`;
+        }
+      });
+
+      const score = Math.round((correctCount / 8) * 100);
+      state.checked[3] = true;
+      state.scores[3] = score;
+      state.summaries[3] = `Matched ${correctCount} / 8 dialogue lines accurately.`;
+
+      const fb = document.getElementById('feedback-act-3');
+      fb.classList.remove('hidden');
+      fb.className = score >= 75
+        ? 'p-4 rounded-xl text-sm bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-300 dark:border-emerald-700 text-emerald-900 dark:text-emerald-200'
+        : 'p-4 rounded-xl text-sm bg-amber-50 dark:bg-amber-950/50 border border-amber-300 dark:border-amber-700 text-amber-900 dark:text-amber-200';
+      fb.innerHTML = `<strong>Score: ${correctCount} / 8 (${score}%).</strong> Review the feedback under each dialogue line above.`;
+
+      setActivityBadge(3, score);
+      lockInputsInSection(3);
+      updateProgressBar();
+    }
+
+    /* =========================================================================
+       ACTIVITY 4: VOCABULARY (8 Sentences)
+    ========================================================================= */
+    function initActivity4Inputs() {
+      const container = document.getElementById('vocab-sentences-container');
+      let html = '';
+      for (let i = 1; i <= 8; i++) {
+        html += `
+          <div class="flex items-center gap-3">
+            <span class="w-7 h-7 rounded-full bg-trench-700 dark:bg-amber-500 text-white dark:text-slate-950 text-xs font-extrabold flex items-center justify-center shrink-0">
+              ${i}
+            </span>
+            <input type="text" id="vocab-sent-${i}" placeholder="Write vocabulary sentence #${i}..."
+              class="shiny-blue-box w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 text-slate-900 dark:text-white text-sm sm:text-base" />
+          </div>
+        `;
+      }
+      container.innerHTML = html;
+    }
+
+    function checkActivity4() {
+      if (state.checked[4]) return;
+      let validCount = 0;
+
+      for (let i = 1; i <= 8; i++) {
+        const inp = document.getElementById(`vocab-sent-${i}`);
+        const val = inp.value.trim();
+        const isGood = val.split(/\s+/).length >= 4 && /^[A-Z]/.test(val) && /[.!?]$/.test(val);
+        if (isGood) {
+          validCount++;
+          inp.classList.add('answer-correct');
+        } else {
+          inp.classList.add('answer-incorrect');
+        }
+      }
+
+      const score = Math.round((validCount / 8) * 100);
+      state.checked[4] = true;
+      state.scores[4] = score;
+      state.summaries[4] = `Completed ${validCount} / 8 well-formed vocabulary sentences.`;
+
+      const fb = document.getElementById('feedback-act-4');
+      fb.classList.remove('hidden');
+      fb.className = score >= 75
+        ? 'p-4 rounded-xl text-sm bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-300 dark:border-emerald-700 text-emerald-900 dark:text-emerald-200'
+        : 'p-4 rounded-xl text-sm bg-amber-50 dark:bg-amber-950/50 border border-amber-300 dark:border-amber-700 text-amber-900 dark:text-amber-200';
+      fb.innerHTML = `<strong>Vocabulary Sentences Checked: ${validCount} / 8 (${score}%).</strong> Green borders indicate complete sentences starting with a capital letter and ending with punctuation.`;
+
+      setActivityBadge(4, score);
+      lockInputsInSection(4);
+      updateProgressBar();
+    }
+
+    /* =========================================================================
+       ACTIVITY 5: DICTATION (8 Audios + Exact Key)
+    ========================================================================= */
+    function initActivity5Dictation() {
+      const container = document.getElementById('dictation-container');
+      container.innerHTML = DICTATION_ITEMS.map((_, idx) => {
+        const num = idx + 1;
+        return `
+          <div class="p-4 rounded-2xl bg-stone-50 dark:bg-slate-800/70 border border-stone-200 dark:border-slate-700 space-y-2.5">
+            <div class="flex flex-col sm:flex-row sm:items-center gap-3">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-trench-800 dark:text-amber-400 shrink-0">
+                Audio ${num}:
+              </span>
+              <audio src="Audio${num}.mp3" controls class="w-full h-9"></audio>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <span class="font-extrabold text-sm text-slate-700 dark:text-slate-300 shrink-0">${num}.</span>
+              <input type="text" id="dict-input-${idx}" placeholder="Type sentence ${num} here..."
+                class="shiny-blue-box w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm sm:text-base" />
+            </div>
+            <div id="dict-fb-${idx}" class="hidden text-xs font-semibold pl-6"></div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function normalizeDictation(str) {
+      return str.trim().replace(/\s+/g, ' ');
+    }
+
+    function checkActivity5() {
+      if (state.checked[5]) return;
+      let correctCount = 0;
+
+      DICTATION_ITEMS.forEach((expected, idx) => {
+        const inp = document.getElementById(`dict-input-${idx}`);
+        const fbEl = document.getElementById(`dict-fb-${idx}`);
+        fbEl.classList.remove('hidden');
+
+        const userNorm = normalizeDictation(inp.value);
+        if (userNorm === expected) {
+          correctCount++;
+          inp.classList.add('answer-correct');
+          fbEl.className = 'text-xs font-bold text-emerald-700 dark:text-emerald-400 pl-6';
+          fbEl.textContent = '✓ Exact match!';
+        } else {
+          inp.classList.add('answer-incorrect');
+          fbEl.className = 'text-xs font-bold text-rose-700 dark:text-rose-400 pl-6';
+          fbEl.textContent = `✗ Answer Key: "${expected}"`;
+        }
+      });
+
+      const score = Math.round((correctCount / 8) * 100);
+      state.checked[5] = true;
+      state.scores[5] = score;
+      state.summaries[5] = `Transcribed ${correctCount} / 8 dictation sentences accurately.`;
+
+      const fb = document.getElementById('feedback-act-5');
+      fb.classList.remove('hidden');
+      fb.className = score >= 75
+        ? 'p-4 rounded-xl text-sm bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-300 dark:border-emerald-700 text-emerald-900 dark:text-emerald-200'
+        : 'p-4 rounded-xl text-sm bg-amber-50 dark:bg-amber-950/50 border border-amber-300 dark:border-amber-700 text-amber-900 dark:text-amber-200';
+      fb.innerHTML = `<strong>Dictation Score: ${correctCount} / 8 (${score}%).</strong> Compare your spelling and punctuation with the Answer Key shown below any incorrect items.`;
+
+      setActivityBadge(5, score);
+      lockInputsInSection(5);
+      updateProgressBar();
+    }
+
+    /* =========================================================================
+       ACTIVITY 6: BRAIN BREAK (24-Piece Jigsaw Puzzle of Image3)
+    ========================================================================= */
+    const PUZZLE_COLS = 6;
+    const PUZZLE_ROWS = 4;
+    const PUZZLE_TOTAL = 24;
+    let puzzleSourceCanvas = null;
+    let puzzleSlots = new Array(PUZZLE_TOTAL).fill(null); // stores piece index 0..23 or null
+    let puzzleTrayOrder = [];
+    let selectedTrayPiece = null;
+    let puzzleSeconds = 0;
+    let puzzleTimerInterval = null;
+
+    function initActivity6Puzzle() {
+      puzzleSourceCanvas = document.createElement('canvas');
+      puzzleSourceCanvas.width = 720;
+      puzzleSourceCanvas.height = 480;
+      const sctx = puzzleSourceCanvas.getContext('2d');
+
+      const img = new Image();
+      img.onload = () => {
+        sctx.drawImage(img, 0, 0, 720, 480);
+        setupPuzzlePieces();
+      };
+      img.onerror = () => {
+        // Draw atmospheric WW1 artwork on canvas if Image3.jpg is not yet present locally
+        drawFallbackWW1Scene(sctx, 720, 480);
+        setupPuzzlePieces();
+      };
+      img.src = 'Image3.jpg';
+    }
+
+    function drawFallbackWW1Scene(ctx, w, h) {
+      const sky = ctx.createLinearGradient(0, 0, 0, h * 0.72);
+      sky.addColorStop(0, '#1e293b');
+      sky.addColorStop(0.55, '#475569');
+      sky.addColorStop(1, '#d97706');
+      ctx.fillStyle = sky;
+      ctx.fillRect(0, 0, w, h);
+
+      // Sun / flare glow
+      ctx.fillStyle = 'rgba(253, 224, 71, 0.35)';
+      ctx.beginPath();
+      ctx.arc(w * 0.72, h * 0.52, 85, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Distant hills & trench silhouettes
+      ctx.fillStyle = '#1c1917';
+      ctx.beginPath();
+      ctx.moveTo(0, h * 0.68);
+      ctx.lineTo(w * 0.25, h * 0.62);
+      ctx.lineTo(w * 0.55, h * 0.67);
+      ctx.lineTo(w * 0.85, h * 0.60);
+      ctx.lineTo(w, h * 0.66);
+      ctx.lineTo(w, h);
+      ctx.lineTo(0, h);
+      ctx.closePath();
+      ctx.fill();
+
+      // Silhouette soldiers marching
+      const positions = [140, 240, 345, 455, 560];
+      positions.forEach((px, idx) => {
+        const py = h * 0.66 + (idx % 2) * 8;
+        ctx.fillStyle = '#0c0a09';
+        ctx.fillRect(px - 8, py - 42, 16, 42);
+        // Brodie helmet
+        ctx.beginPath();
+        ctx.ellipse(px, py - 46, 15, 6, 0, 0, Math.PI * 2);
+        ctx.fill();
+        // Rifle silhouette
+        ctx.strokeStyle = '#0c0a09';
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.moveTo(px + 6, py - 10);
+        ctx.lineTo(px + 22, py - 62);
+        ctx.stroke();
+      });
+
+      // Poppies in foreground
+      for (let i = 0; i < 18; i++) {
+        const rx = 35 + i * 38;
+        const ry = h * 0.84 + Math.sin(i * 1.7) * 24;
+        ctx.fillStyle = '#dc2626';
+        ctx.beginPath();
+        ctx.arc(rx, ry, 7, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = '#111827';
+        ctx.beginPath();
+        ctx.arc(rx, ry, 2.5, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      ctx.fillStyle = 'rgba(255,255,255,0.85)';
+      ctx.font = 'bold 20px Inter, sans-serif';
+      ctx.fillText('Image3 — Dulce et Decorum Est (1917)', 24, 38);
+    }
+
+    function setupPuzzlePieces() {
+      // Render Target Thumbnail
+      const targetCanvas = document.getElementById('puzzle-target-canvas');
+      targetCanvas.width = 360;
+      targetCanvas.height = 240;
+      targetCanvas.getContext('2d').drawImage(puzzleSourceCanvas, 0, 0, 360, 240);
+
+      // Setup Board Canvas
+      const boardCanvas = document.getElementById('puzzle-board-canvas');
+      boardCanvas.width = 720;
+      boardCanvas.height = 480;
+
+      // Drag and drop on Board Canvas
+      boardCanvas.ondragover = (e) => e.preventDefault();
+      boardCanvas.ondrop = (e) => {
+        e.preventDefault();
+        if (state.checked[6]) return;
+        const pieceId = parseInt(e.dataTransfer.getData('text/plain'), 10);
+        if (isNaN(pieceId)) return;
+        const slotIdx = getBoardSlotFromEvent(boardCanvas, e);
+        placePieceInSlot(pieceId, slotIdx);
+      };
+
+      // Click / Tap on Board Canvas (supports mobile tap-to-place OR click placed piece to remove)
+      boardCanvas.onclick = (e) => {
+        if (state.checked[6]) return;
+        const slotIdx = getBoardSlotFromEvent(boardCanvas, e);
+        if (selectedTrayPiece !== null) {
+          placePieceInSlot(selectedTrayPiece, slotIdx);
+          selectedTrayPiece = null;
+        } else if (puzzleSlots[slotIdx] !== null) {
+          // Return piece to tray
+          puzzleSlots[slotIdx] = null;
+          renderPuzzleUI();
+        }
+      };
+
+      resetPuzzle();
+    }
+
+    function getBoardSlotFromEvent(canvas, evt) {
+      const rect = canvas.getBoundingClientRect();
+      const x = ((evt.clientX - rect.left) / rect.width) * canvas.width;
+      const y = ((evt.clientY - rect.top) / rect.height) * canvas.height;
+      const col = Math.min(PUZZLE_COLS - 1, Math.max(0, Math.floor(x / (canvas.width / PUZZLE_COLS))));
+      const row = Math.min(PUZZLE_ROWS - 1, Math.max(0, Math.floor(y / (canvas.height / PUZZLE_ROWS))));
+      return row * PUZZLE_COLS + col;
+    }
+
+    function placePieceInSlot(pieceId, slotIdx) {
+      // If piece was already in another slot, clear old slot
+      const prevSlot = puzzleSlots.indexOf(pieceId);
+      if (prevSlot !== -1) puzzleSlots[prevSlot] = null;
+      puzzleSlots[slotIdx] = pieceId;
+      renderPuzzleUI();
+    }
+
+    function resetPuzzle() {
+      if (state.checked[6]) {
+        // Allow Do Again even if checked, resetting Activity 6 state so user can replay
+        delete state.checked[6];
+        state.scores[6] = 0;
+        const checkBtn = document.getElementById('check-btn-6');
+        checkBtn.disabled = false;
+        checkBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+        checkBtn.innerHTML = `<span>Check Answers</span>`;
+        document.getElementById('badge-act-6').textContent = 'Not Checked';
+        document.getElementById('feedback-act-6').classList.add('hidden');
+        updateProgressBar();
+      }
+
+      puzzleSlots = new Array(PUZZLE_TOTAL).fill(null);
+      selectedTrayPiece = null;
+      puzzleTrayOrder = Array.from({ length: PUZZLE_TOTAL }, (_, i) => i);
+      // Fisher-Yates Shuffle
+      for (let i = puzzleTrayOrder.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [puzzleTrayOrder[i], puzzleTrayOrder[j]] = [puzzleTrayOrder[j], puzzleTrayOrder[i]];
+      }
+
+      clearInterval(puzzleTimerInterval);
+      puzzleSeconds = 0;
+      updatePuzzleTimerText();
+      puzzleTimerInterval = setInterval(() => {
+        if (!state.checked[6]) {
+          puzzleSeconds++;
+          updatePuzzleTimerText();
+        }
+      }, 1000);
+
+      renderPuzzleUI();
+    }
+
+    function updatePuzzleTimerText() {
+      const mins = String(Math.floor(puzzleSeconds / 60)).padStart(2, '0');
+      const secs = String(puzzleSeconds % 60).padStart(2, '0');
+      document.getElementById('puzzle-timer').textContent = `Time: ${mins}:${secs}`;
+    }
+
+    function renderPuzzleUI() {
+      const boardCanvas = document.getElementById('puzzle-board-canvas');
+      const bctx = boardCanvas.getContext('2d');
+      const cellW = boardCanvas.width / PUZZLE_COLS;
+      const cellH = boardCanvas.height / PUZZLE_ROWS;
+
+      bctx.clearRect(0, 0, boardCanvas.width, boardCanvas.height);
+
+      // Clean board background with no faded image or numbers
+      const isDark = document.documentElement.classList.contains('dark');
+      bctx.fillStyle = isDark ? '#0f172a' : '#f1f5f9';
+      bctx.fillRect(0, 0, boardCanvas.width, boardCanvas.height);
+
+      let placedCount = 0;
+      for (let slot = 0; slot < PUZZLE_TOTAL; slot++) {
+        const col = slot % PUZZLE_COLS;
+        const row = Math.floor(slot / PUZZLE_COLS);
+        const dx = col * cellW;
+        const dy = row * cellH;
+
+        const pieceId = puzzleSlots[slot];
+        if (pieceId !== null) {
+          placedCount++;
+          const srcCol = pieceId % PUZZLE_COLS;
+          const srcRow = Math.floor(pieceId / PUZZLE_COLS);
+          bctx.drawImage(
+            puzzleSourceCanvas,
+            srcCol * cellW, srcRow * cellH, cellW, cellH,
+            dx, dy, cellW, cellH
+          );
+        }
+
+        bctx.strokeStyle = 'rgba(59, 130, 246, 0.55)';
+        bctx.lineWidth = 2;
+        bctx.strokeRect(dx, dy, cellW, cellH);
+      }
+
+      document.getElementById('puzzle-placed-count').textContent = `${placedCount} / 24 Placed`;
+
+      // Render Shuffled Tray (pieces not yet placed on the board)
+      const trayEl = document.getElementById('puzzle-tray');
+      const unplaced = puzzleTrayOrder.filter(pid => !puzzleSlots.includes(pid));
+      trayEl.innerHTML = '';
+
+      if (unplaced.length === 0) {
+        trayEl.innerHTML = `<div class="col-span-full text-center py-3 text-xs font-bold text-emerald-700 dark:text-emerald-400">All 24 pieces placed on the board! Click "Check Answers" or click any board square to move a piece back.</div>`;
+        return;
+      }
+
+      unplaced.forEach(pieceId => {
+        const pieceCanvas = document.createElement('canvas');
+        pieceCanvas.width = 120;
+        pieceCanvas.height = 80;
+        const pctx = pieceCanvas.getContext('2d');
+        const srcCol = pieceId % PUZZLE_COLS;
+        const srcRow = Math.floor(pieceId / PUZZLE_COLS);
+        const sCellW = puzzleSourceCanvas.width / PUZZLE_COLS;
+        const sCellH = puzzleSourceCanvas.height / PUZZLE_ROWS;
+        pctx.drawImage(
+          puzzleSourceCanvas,
+          srcCol * sCellW, srcRow * sCellH, sCellW, sCellH,
+          0, 0, 120, 80
+        );
+
+        const wrapper = document.createElement('button');
+        wrapper.type = 'button';
+        wrapper.draggable = !state.checked[6];
+        wrapper.className = `rounded-xl overflow-hidden border-2 transition shadow-sm bg-slate-900 ${
+          selectedTrayPiece === pieceId
+            ? 'border-amber-400 ring-2 ring-amber-400 scale-105'
+            : 'border-blue-500/60 hover:border-sky-400'
+        }`;
+        pieceCanvas.className = 'w-full h-auto block pointer-events-none';
+        wrapper.appendChild(pieceCanvas);
+
+        wrapper.ondragstart = (e) => {
+          e.dataTransfer.setData('text/plain', String(pieceId));
+        };
+        wrapper.onclick = () => {
+          if (state.checked[6]) return;
+          selectedTrayPiece = selectedTrayPiece === pieceId ? null : pieceId;
+          renderPuzzleUI();
+        };
+
+        trayEl.appendChild(wrapper);
+      });
+    }
+
+    function checkActivity6() {
+      if (state.checked[6]) return;
+      clearInterval(puzzleTimerInterval);
+
+      let correctPieces = 0;
+      for (let i = 0; i < PUZZLE_TOTAL; i++) {
+        if (puzzleSlots[i] === i) correctPieces++;
+      }
+
+      const score = Math.round((correctPieces / PUZZLE_TOTAL) * 100);
+      state.checked[6] = true;
+      state.scores[6] = score;
+      state.summaries[6] = `Placed ${correctPieces} / 24 puzzle squares in exact position (${document.getElementById('puzzle-timer').textContent}).`;
+
+      const fb = document.getElementById('feedback-act-6');
+      fb.classList.remove('hidden');
+      fb.className = score === 100
+        ? 'p-4 rounded-xl text-sm bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-300 dark:border-emerald-700 text-emerald-900 dark:text-emerald-200'
+        : 'p-4 rounded-xl text-sm bg-amber-50 dark:bg-amber-950/50 border border-amber-300 dark:border-amber-700 text-amber-900 dark:text-amber-200';
+      fb.innerHTML = `<strong>Puzzle Result: ${correctPieces} / 24 squares in exact position (${score}%).</strong> Click "Do Again" if you wish to reshuffle and replay.`;
+
+      setActivityBadge(6, score);
+      const checkBtn = document.getElementById('check-btn-6');
+      checkBtn.disabled = true;
+      checkBtn.classList.add('opacity-50', 'cursor-not-allowed');
+      checkBtn.innerHTML = `<span>Answers Checked &amp; Locked</span>`;
+      updateProgressBar();
+    }
+
+    /* =========================================================================
+       ACTIVITY 7: READING COMPREHENSION
+    ========================================================================= */
+    function initActivity7Reading() {
+      const mcContainer = document.getElementById('reading-mc-container');
+      mcContainer.innerHTML = READING_MC_QUESTIONS.map((item, qIdx) => `
+        <div class="p-4 rounded-2xl bg-stone-50 dark:bg-slate-800/70 border border-stone-200 dark:border-slate-700 space-y-2.5" id="mc-card-${qIdx}">
+          <p class="font-bold text-sm sm:text-base text-slate-900 dark:text-white">${item.q}</p>
+          <div class="space-y-2">
+            ${item.options.map((opt, oIdx) => `
+              <label class="flex items-start gap-2.5 p-2.5 rounded-xl border border-stone-200 dark:border-slate-700 bg-white dark:bg-slate-900 cursor-pointer hover:border-blue-400 transition">
+                <input type="radio" name="reading-mc-${qIdx}" value="${oIdx}" class="mt-1 accent-blue-600" />
+                <span class="text-xs sm:text-sm text-slate-800 dark:text-slate-200">${opt}</span>
+              </label>
+            `).join('')}
+          </div>
+          <div id="mc-fb-${qIdx}" class="hidden text-xs font-bold"></div>
+        </div>
+      `).join('');
+
+      const bulletsContainer = document.getElementById('reading-bullets-container');
+      let bulletsHtml = '';
+      for (let i = 1; i <= 5; i++) {
+        bulletsHtml += `
+          <div class="flex items-center gap-3">
+            <span class="w-7 h-7 rounded-full bg-blue-600 text-white text-xs font-extrabold flex items-center justify-center shrink-0">
+              ${i}
+            </span>
+            <input type="text" id="reading-bullet-${i}" placeholder="Write specific full-sentence summary bullet #${i}..."
+              class="shiny-blue-box w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 text-slate-900 dark:text-white text-sm sm:text-base" />
+          </div>
+        `;
+      }
+      bulletsContainer.innerHTML = bulletsHtml;
+    }
+
+    function checkActivity7() {
+      if (state.checked[7]) return;
+      let mcCorrect = 0;
+
+      READING_MC_QUESTIONS.forEach((item, qIdx) => {
+        const selected = document.querySelector(`input[name="reading-mc-${qIdx}"]:checked`);
+        const fbEl = document.getElementById(`mc-fb-${qIdx}`);
+        const card = document.getElementById(`mc-card-${qIdx}`);
+        fbEl.classList.remove('hidden');
+
+        if (selected && parseInt(selected.value, 10) === item.correct) {
+          mcCorrect++;
+          card.classList.add('answer-correct');
+          fbEl.className = 'text-xs font-bold text-emerald-700 dark:text-emerald-400';
+          fbEl.textContent = '✓ Correct!';
+        } else {
+          card.classList.add('answer-incorrect');
+          fbEl.className = 'text-xs font-bold text-rose-700 dark:text-rose-400';
+          fbEl.textContent = `✗ Correct answer: ${item.options[item.correct]}`;
+        }
+      });
+
+      let bulletsValid = 0;
+      for (let i = 1; i <= 5; i++) {
+        const inp = document.getElementById(`reading-bullet-${i}`);
+        const val = inp.value.trim();
+        const isGood = val.split(/\s+/).length >= 5 && /^[A-Z]/.test(val) && /[.!?]$/.test(val);
+        if (isGood) {
+          bulletsValid++;
+          inp.classList.add('answer-correct');
+        } else {
+          inp.classList.add('answer-incorrect');
+        }
+      }
+
+      const score = Math.round(((mcCorrect + bulletsValid) / 10) * 100);
+      state.checked[7] = true;
+      state.scores[7] = score;
+      state.summaries[7] = `Answered ${mcCorrect}/5 comprehension questions and wrote ${bulletsValid}/5 full-sentence summary bullets.`;
+
+      const fb = document.getElementById('feedback-act-7');
+      fb.classList.remove('hidden');
+      fb.className = score >= 70
+        ? 'p-4 rounded-xl text-sm bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-300 dark:border-emerald-700 text-emerald-900 dark:text-emerald-200'
+        : 'p-4 rounded-xl text-sm bg-amber-50 dark:bg-amber-950/50 border border-amber-300 dark:border-amber-700 text-amber-900 dark:text-amber-200';
+      fb.innerHTML = `<strong>Reading Comprehension Score: ${score}%</strong> (${mcCorrect}/5 multiple choice + ${bulletsValid}/5 summary sentences).`;
+
+      setActivityBadge(7, score);
+      lockInputsInSection(7);
+      updateProgressBar();
+    }
+
+    /* =========================================================================
+       ACTIVITY 8: SYNTAX (Because, But, So)
+    ========================================================================= */
+    function initActivity8Syntax() {
+      const container = document.getElementById('syntax-sentences-container');
+      container.innerHTML = SYNTAX_PROMPTS.map((item, idx) => `
+        <div class="p-4 rounded-2xl bg-stone-50 dark:bg-slate-800/70 border border-stone-200 dark:border-slate-700 space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <label for="syntax-inp-${idx}" class="font-bold text-sm sm:text-base text-slate-900 dark:text-white">
+              ${idx + 1}. ${item.stem} ...
+            </label>
+            <span class="text-[11px] font-semibold text-slate-500 dark:text-slate-400">${item.hint}</span>
+          </div>
+          <input type="text" id="syntax-inp-${idx}" placeholder="${item.stem} ..."
+            class="shiny-blue-box w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm sm:text-base" />
+          <div id="syntax-fb-${idx}" class="hidden text-xs font-semibold"></div>
+        </div>
+      `).join('');
+    }
+
+    function checkActivity8() {
+      if (state.checked[8]) return;
+      let validCount = 0;
+
+      SYNTAX_PROMPTS.forEach((item, idx) => {
+        const inp = document.getElementById(`syntax-inp-${idx}`);
+        const fbEl = document.getElementById(`syntax-fb-${idx}`);
+        fbEl.classList.remove('hidden');
+
+        const val = inp.value.trim();
+        const lower = val.toLowerCase();
+        const hasConjunction = lower.includes(item.type);
+        const wordCount = val.split(/\s+/).filter(Boolean).length;
+        const endsWithPunct = /[.!?]$/.test(val);
+
+        if (wordCount >= 4 && endsWithPunct && (hasConjunction || wordCount >= 5)) {
+          validCount++;
+          inp.classList.add('answer-correct');
+          fbEl.className = 'text-xs font-bold text-emerald-700 dark:text-emerald-400';
+          fbEl.textContent = `✓ Well-structured "${item.type}" clause!`;
+        } else {
+          inp.classList.add('answer-incorrect');
+          fbEl.className = 'text-xs font-bold text-rose-700 dark:text-rose-400';
+          fbEl.textContent = `✗ Complete the thought with at least 4 words and end with punctuation.`;
+        }
+      });
+
+      const score = Math.round((validCount / SYNTAX_PROMPTS.length) * 100);
+      state.checked[8] = true;
+      state.scores[8] = score;
+      state.summaries[8] = `Completed ${validCount} / 6 because/but/so syntax expansions.`;
+
+      const fb = document.getElementById('feedback-act-8');
+      fb.classList.remove('hidden');
+      fb.className = score >= 70
+        ? 'p-4 rounded-xl text-sm bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-300 dark:border-emerald-700 text-emerald-900 dark:text-emerald-200'
+        : 'p-4 rounded-xl text-sm bg-amber-50 dark:bg-amber-950/50 border border-amber-300 dark:border-amber-700 text-amber-900 dark:text-amber-200';
+      fb.innerHTML = `<strong>Syntax Score: ${validCount} / 6 (${score}%).</strong> Your sentences are now locked.`;
+
+      setActivityBadge(8, score);
+      lockInputsInSection(8);
+      updateProgressBar();
+    }
+
+    /* =========================================================================
+       ACTIVITY 9: MORPHOLOGY
+    ========================================================================= */
+    function initActivity9Morphology() {
+      const container = document.getElementById('morphology-questions-container');
+      container.innerHTML = MORPHOLOGY_QUESTIONS.map((item, qIdx) => `
+        <div class="p-4 rounded-2xl bg-stone-50 dark:bg-slate-800/70 border border-stone-200 dark:border-slate-700 space-y-2.5" id="morph-card-${qIdx}">
+          <p class="font-bold text-sm text-slate-900 dark:text-white">${item.q}</p>
+          <div class="space-y-2">
+            ${item.options.map((opt, oIdx) => `
+              <label class="flex items-start gap-2.5 p-2.5 rounded-xl border border-stone-200 dark:border-slate-700 bg-white dark:bg-slate-900 cursor-pointer hover:border-blue-400 transition">
+                <input type="radio" name="morph-q-${qIdx}" value="${oIdx}" class="mt-1 accent-blue-600" />
+                <span class="text-xs sm:text-sm text-slate-800 dark:text-slate-200">${opt}</span>
+              </label>
+            `).join('')}
+          </div>
+          <div id="morph-fb-${qIdx}" class="hidden text-xs font-bold"></div>
+        </div>
+      `).join('');
+    }
+
+    function checkActivity9() {
+      if (state.checked[9]) return;
+      let correctCount = 0;
+
+      MORPHOLOGY_QUESTIONS.forEach((item, qIdx) => {
+        const selected = document.querySelector(`input[name="morph-q-${qIdx}"]:checked`);
+        const fbEl = document.getElementById(`morph-fb-${qIdx}`);
+        const card = document.getElementById(`morph-card-${qIdx}`);
+        fbEl.classList.remove('hidden');
+
+        if (selected && parseInt(selected.value, 10) === item.correct) {
+          correctCount++;
+          card.classList.add('answer-correct');
+          fbEl.className = 'text-xs font-bold text-emerald-700 dark:text-emerald-400';
+          fbEl.textContent = '✓ Correct!';
+        } else {
+          card.classList.add('answer-incorrect');
+          fbEl.className = 'text-xs font-bold text-rose-700 dark:text-rose-400';
+          fbEl.textContent = `✗ Correct answer: ${item.options[item.correct]}`;
+        }
+      });
+
+      const score = Math.round((correctCount / MORPHOLOGY_QUESTIONS.length) * 100);
+      state.checked[9] = true;
+      state.scores[9] = score;
+      state.summaries[9] = `Answered ${correctCount} / 4 morphology & irony questions accurately.`;
+
+      const fb = document.getElementById('feedback-act-9');
+      fb.classList.remove('hidden');
+      fb.className = score >= 75
+        ? 'p-4 rounded-xl text-sm bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-300 dark:border-emerald-700 text-emerald-900 dark:text-emerald-200'
+        : 'p-4 rounded-xl text-sm bg-amber-50 dark:bg-amber-950/50 border border-amber-300 dark:border-amber-700 text-amber-900 dark:text-amber-200';
+      fb.innerHTML = `<strong>Morphology Score: ${correctCount} / 4 (${score}%).</strong>`;
+
+      setActivityBadge(9, score);
+      lockInputsInSection(9);
+      updateProgressBar();
+    }
+
+    /* =========================================================================
+       ACTIVITY 10: WRITING ESSAY (150+ words, 15 vocab, full mechanics check)
+    ========================================================================= */
+    function initActivity10EssayVocab() {
+      const grid = document.getElementById('essay-vocab-grid');
+      grid.innerHTML = ESSAY_VOCAB.map(v => `
+        <button type="button" onclick="insertVocabWord('${v.word}')"
+          class="text-left p-3 rounded-xl bg-stone-50 dark:bg-slate-800 hover:bg-blue-50 dark:hover:bg-slate-700 border border-stone-200 dark:border-slate-700 transition group">
+          <div class="font-extrabold text-xs sm:text-sm text-blue-700 dark:text-sky-400 group-hover:underline">
+            ${v.word}
+          </div>
+          <div class="text-xs text-slate-600 dark:text-slate-300 mt-0.5 leading-snug">
+            ${v.def}
+          </div>
+        </button>
+      `).join('');
+    }
+
+    function insertVocabWord(word) {
+      if (state.checked[10]) return;
+      const box = document.getElementById('act10-essay');
+      const start = box.selectionStart || box.value.length;
+      const end = box.selectionEnd || box.value.length;
+      const before = box.value.substring(0, start);
+      const after = box.value.substring(end);
+      const spacer = before && !/\s$/.test(before) ? ' ' : '';
+      box.value = before + spacer + word + ' ' + after;
+      box.focus();
+      updateEssayStats();
+      showToast(`Inserted "${word}" into your essay.`);
+    }
+
+    function updateEssayStats() {
+      const text = document.getElementById('act10-essay').value;
+      const words = text.trim().split(/\s+/).filter(Boolean);
+      state.essayWordCount = words.length;
+      document.getElementById('act10-word-count').textContent = `Word Count: ${words.length} / 150 words`;
+
+      const lower = text.toLowerCase();
+      const usedCount = ESSAY_VOCAB.filter(v => lower.includes(v.word.toLowerCase())).length;
+      document.getElementById('vocab-used-badge').textContent = `Advanced Words Used: ${usedCount} / 15`;
+    }
+
+    function analyzeEssayMechanics(text) {
+      const words = text.trim().split(/\s+/).filter(Boolean);
+      const wordCount = words.length;
+      const sentences = text.trim().split(/(?<=[.!?])\s+/).map(s => s.trim()).filter(Boolean);
+      const issues = [];
+
+      // 1. Word count
+      if (wordCount < 150) {
+        issues.push(`Word Count: ${wordCount} words written (minimum 150 words required).`);
+      }
+
+      // 2. Common Spelling Mistakes
+      const commonMisspellings = {
+        'beleive': 'believe',
+        'beleived': 'believed',
+        'definately': 'definitely',
+        'seperate': 'separate',
+        'occured': 'occurred',
+        'recieve': 'receive',
+        'solders': 'soldiers',
+        'poam': 'poem',
+        'poams': 'poems',
+        'futil': 'futile',
+        'warfair': 'warfare',
+        'teh': 'the',
+        'alot': 'a lot'
+      };
+      const foundSpelling = [];
+      words.forEach(w => {
+        const clean = w.toLowerCase().replace(/[^a-z]/g, '');
+        if (commonMisspellings[clean]) {
+          foundSpelling.push(`"${w}" → "${commonMisspellings[clean]}"`);
+        }
+      });
+      if (foundSpelling.length > 0) {
+        issues.push(`Spelling: Check ${[...new Set(foundSpelling)].join(', ')}.`);
+      }
+
+      // 3. Capital Letters
+      const uncapitalizedSentences = sentences.filter(s => /^[a-z]/.test(s)).length;
+      const lowercaseI = (text.match(/\bi\b/g) || []).length;
+      const lowercaseOwen = (text.match(/\b(wilfred|owen)\b/g) || []).length;
+      if (uncapitalizedSentences > 0 || lowercaseI > 0 || lowercaseOwen > 0) {
+        issues.push(`Capitalization: Ensure every sentence starts with a capital letter, "I" is capitalized, and "Wilfred Owen" is capitalized.`);
+      }
+
+      // 4. Punctuation
+      const missingEndPunct = sentences.filter(s => !/[.!?]$/.test(s)).length;
+      if (wordCount > 0 && missingEndPunct > 0) {
+        issues.push(`Punctuation: ${missingEndPunct} sentence(s) missing terminal punctuation (. ! ?).`);
+      }
+
+      // 5. Subject-Verb Agreement
+      const svaRegex = /\b(he write|owen write|soldiers was|men was|they was|war were|people believes|he believe)\b/gi;
+      const svaMatches = text.match(svaRegex) || [];
+      if (svaMatches.length > 0) {
+        issues.push(`Subject-Verb Agreement: Review "${[...new Set(svaMatches)].join(', ')}" (e.g., "Owen writes", "soldiers were").`);
+      }
+
+      // 6. Tense Consistency
+      const hasPast = /\b(wrote|fought|died|believed|suffered|was|were)\b/i.test(text);
+      const hasPresent = /\b(writes|shows|proves|demonstrates|reveals|is|are)\b/i.test(text);
+      if (!hasPast && !hasPresent && wordCount > 10) {
+        issues.push(`Tense: Use consistent literary present tense ("Owen shows...") for poem analysis and past tense ("Owen served...") for historical events.`);
+      }
+
+      // 7. Run-on Sentences
+      const runOns = sentences.filter(s => s.split(/\s+/).length > 42).length;
+      if (runOns > 0) {
+        issues.push(`Run-on Sentences: ${runOns} very long sentence(s) detected (42+ words). Consider splitting with a period or semicolon.`);
+      }
+
+      return { wordCount, sentencesCount: sentences.length, issues };
+    }
+
+    function checkActivity10() {
+      if (state.checked[10]) return;
+      const box = document.getElementById('act10-essay');
+      const analysis = analyzeEssayMechanics(box.value);
+      state.essayWordCount = analysis.wordCount;
+      state.essayIssues = analysis.issues;
+
+      const lower = box.value.toLowerCase();
+      const vocabUsed = ESSAY_VOCAB.filter(v => lower.includes(v.word.toLowerCase())).length;
+
+      let score = 0;
+      if (analysis.wordCount > 0) {
+        const lengthPts = Math.min(50, Math.round((analysis.wordCount / 150) * 50));
+        const vocabPts = Math.min(20, vocabUsed * 4);
+        const mechanicsPts = Math.max(0, 30 - analysis.issues.length * 6);
+        score = Math.min(100, lengthPts + vocabPts + mechanicsPts);
+      }
+
+      state.checked[10] = true;
+      state.scores[10] = score;
+      state.summaries[10] = `Wrote ${analysis.wordCount} words, used ${vocabUsed} advanced vocabulary words, ${analysis.issues.length} mechanic note(s).`;
+
+      const fb = document.getElementById('feedback-act-10');
+      fb.classList.remove('hidden');
+      box.classList.add(score >= 70 ? 'answer-correct' : 'answer-incorrect');
+
+      fb.className = score >= 70
+        ? 'p-5 rounded-2xl text-sm space-y-2 bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-300 dark:border-emerald-700 text-emerald-900 dark:text-emerald-200'
+        : 'p-5 rounded-2xl text-sm space-y-2 bg-amber-50 dark:bg-amber-950/50 border border-amber-300 dark:border-amber-700 text-amber-900 dark:text-amber-200';
+
+      const issuesHtml = analysis.issues.length === 0
+        ? `<p class="font-bold text-emerald-700 dark:text-emerald-300">✓ Excellent mechanics! Spelling, capitalization, punctuation, subject-verb agreement, tense, sentence boundaries, and word count all look strong.</p>`
+        : `<ul class="list-disc pl-5 space-y-1">${analysis.issues.map(i => `<li>${i}</li>`).join('')}</ul>`;
+
+      fb.innerHTML = `
+        <div class="font-extrabold text-base">Essay Evaluation: ${score}% (${analysis.wordCount} words &bull; ${vocabUsed}/15 advanced vocabulary words)</div>
+        ${issuesHtml}
+      `;
+
+      setActivityBadge(10, score);
+      lockInputsInSection(10);
+      updateProgressBar();
+    }
+
+    /* =========================================================================
+       SUBMIT & RESULTS DASHBOARD (Works even if incomplete)
+    ========================================================================= */
+    function submitWorksheet() {
+      // Capture latest essay word count even if Activity 10 wasn't locked yet
+      const essayText = document.getElementById('act10-essay').value.trim();
+      if (essayText) {
+        state.essayWordCount = essayText.split(/\s+/).filter(Boolean).length;
+      }
+
+      const nameVal = document.getElementById('student-name').value.trim() || 'Student';
+      const dateVal = state.selectedDate || 'Date Not Selected';
+      document.getElementById('res-student-meta').textContent = `Student: ${nameVal} • Date: ${dateVal}`;
+
+      const activityNames = [
+        '1. Video Discussion',
+        '2. Comic Narrative',
+        '3. Trench Conversation',
+        '4. WW1 Vocabulary',
+        '5. Audio Dictation',
+        '6. 24-Piece Brain Break',
+        '7. Reading Comprehension',
+        '8. Syntax (Because/But/So)',
+        '9. Morphology & Irony',
+        '10. Opinion Essay'
+      ];
+
+      let totalScoreSum = 0;
+      let checkedCount = 0;
+      for (let i = 1; i <= 10; i++) {
+        totalScoreSum += state.scores[i] || 0;
+        if (state.checked[i]) checkedCount++;
+      }
+
+      const overallPct = Math.round(totalScoreSum / 10);
+      const totalPts = Math.round(totalScoreSum / 10);
+
+      document.getElementById('res-overall-percent').textContent = `${overallPct}%`;
+      document.getElementById('res-overall-points').textContent = `${totalPts} / 100 Average Points`;
+      document.getElementById('res-completed-count').textContent = `${checkedCount} / 10`;
+      document.getElementById('res-essay-words').textContent = `${state.essayWordCount}`;
+
+      let tier = 'Beginning';
+      if (overallPct >= 90) tier = 'Exemplary (C1)';
+      else if (overallPct >= 75) tier = 'Proficient (B2)';
+      else if (overallPct >= 50) tier = 'Developing (B1)';
+      document.getElementById('res-grade-tier').textContent = tier;
+
+      // Teacher Feedback
+      let feedbackMsg = '';
+      if (checkedCount < 10) {
+        feedbackMsg = `You have checked ${checkedCount} out of 10 activities so far, earning an overall score of ${overallPct}%. Remember you can return to any unchecked activity, click "Check Answers," and re-submit anytime to update your score.`;
+      } else if (overallPct >= 85) {
+        feedbackMsg = `Outstanding literary and linguistic work, ${nameVal}! You demonstrated deep comprehension of Wilfred Owen’s anti-war poetry, trench letters, morphology, and persuasive essay writing.`;
+      } else if (overallPct >= 65) {
+        feedbackMsg = `Solid effort, ${nameVal}! You grasped the main themes of Wilfred Owen’s World War I poetry. Review the specific recommendations below to sharpen your dictation accuracy, syntax, and essay mechanics.`;
+      } else {
+        feedbackMsg = `Good start, ${nameVal}. Use the 8 tailored recommendations below to review Owen’s biography, poem vocabulary, and sentence structure step by step.`;
+      }
+      document.getElementById('res-teacher-feedback').textContent = feedbackMsg;
+
+      // Detailed Breakdown Table
+      const tbody = document.getElementById('results-table-body');
+      tbody.innerHTML = activityNames.map((label, idx) => {
+        const num = idx + 1;
+        const isChecked = !!state.checked[num];
+        const sc = state.scores[num] || 0;
+        const statusBadge = isChecked
+          ? `<span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-300">Checked</span>`
+          : `<span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-400">Unchecked</span>`;
+        return `
+          <tr>
+            <td class="p-3.5 font-bold text-slate-900 dark:text-white">${label}</td>
+            <td class="p-3.5">${statusBadge}</td>
+            <td class="p-3.5 font-extrabold ${sc >= 70 ? 'text-emerald-600 dark:text-emerald-400' : 'text-amber-600 dark:text-amber-400'}">${sc}%</td>
+            <td class="p-3.5 text-slate-700 dark:text-slate-300">${state.summaries[num]}</td>
+          </tr>
+        `;
+      }).join('');
+
+      // Skill Domain Bars
+      const domains = [
+        { name: 'Listening & Dictation (Act 1, 5)', val: Math.round((state.scores[1] + state.scores[5]) / 2), color: 'from-sky-500 to-blue-600' },
+        { name: 'Reading & Dialogue (Act 3, 7)', val: Math.round((state.scores[3] + state.scores[7]) / 2), color: 'from-emerald-500 to-teal-600' },
+        { name: 'Vocabulary & Morphology (Act 4, 9)', val: Math.round((state.scores[4] + state.scores[9]) / 2), color: 'from-purple-500 to-indigo-600' },
+        { name: 'Syntax & Essay Writing (Act 2, 8, 10)', val: Math.round((state.scores[2] + state.scores[8] + state.scores[10]) / 3), color: 'from-amber-500 to-orange-600' }
+      ];
+      document.getElementById('skill-bars-container').innerHTML = domains.map(d => `
+        <div class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-stone-200 dark:border-slate-700 space-y-1.5">
+          <div class="flex justify-between text-xs font-bold">
+            <span class="text-slate-800 dark:text-slate-200">${d.name}</span>
+            <span class="text-blue-600 dark:text-sky-400">${d.val}%</span>
+          </div>
+          <div class="w-full h-3 bg-stone-200 dark:bg-slate-800 rounded-full overflow-hidden">
+            <div class="h-full rounded-full bg-gradient-to-r ${d.color}" style="width: ${d.val}%;"></div>
+          </div>
+        </div>
+      `).join('');
+
+      // Generate 8 Specific Recommendations based on user answers and results
+      generate8Recommendations();
+
+      goToSection(11);
+      renderResultsCharts();
+    }
+
+    function generate8Recommendations() {
+      const recs = [];
+
+      if (!state.checked[1] || state.scores[1] < 100) {
+        recs.push("Activity 1 (Video Discussion): Practice summarizing main video arguments in 5 complete sentences using Pre-C1 connectors like 'furthermore' and 'consequently.'");
+      } else {
+        recs.push("Activity 1 (Video Discussion): Strong video summary! Challenge yourself to incorporate direct quotes from Wilfred Owen when explaining his anti-war stance.");
+      }
+
+      if (!state.checked[2] || state.scores[2] < 100) {
+        recs.push("Activity 2 (Comic): Describe each panel of Image2 in chronological order using clear past-tense action verbs and sensory details.");
+      } else {
+        recs.push("Activity 2 (Comic): Excellent visual storytelling! Try linking your 5 comic sentences into a cohesive descriptive paragraph.");
+      }
+
+      if (!state.checked[3] || state.scores[3] < 85) {
+        recs.push("Activity 3 (Conversation): Look for question-word clues (Why → Because, Which → Favorite poem, Did → Yes/No) to match Person A and Person B accurately.");
+      } else {
+        recs.push("Activity 3 (Conversation): Great dialogue comprehension! Read the 16 lines aloud with a partner to practice natural British conversational rhythm.");
+      }
+
+      if (!state.checked[4] || state.scores[4] < 85) {
+        recs.push("Activity 4 (Vocabulary): Review Video2 and Image5, ensuring each of your 8 sentences uses a target WW1 term in a clear historical context.");
+      } else {
+        recs.push("Activity 4 (Vocabulary): Strong command of WW1 terminology! Reuse these terms in your final opinion essay to elevate your academic register.");
+      }
+
+      if (!state.checked[5] || state.scores[5] < 85) {
+        recs.push("Activity 5 (Dictation): Replay Audio1–Audio8 at a steady pace and double-check spelling of 'Dulce et Decorum Est,' 'poisonous,' and 'honorable.'");
+      } else {
+        recs.push("Activity 5 (Dictation): Sharp listening accuracy! Your spelling and punctuation closely match the spoken audio.");
+      }
+
+      if (!state.checked[6] || state.scores[6] < 100) {
+        recs.push("Activity 6 (Brain Break): Use edge lighting, horizon lines, and soldier silhouettes in the Target Image3 preview to place corner and border squares first.");
+      } else {
+        recs.push("Activity 6 (Brain Break): Complete 24-piece spatial reconstruction! Visual observation skills directly support imagery analysis in poetry.");
+      }
+
+      if (!state.checked[7] || state.scores[7] < 80 || !state.checked[8] || state.scores[8] < 80 || !state.checked[9] || state.scores[9] < 80) {
+        recs.push("Activities 7–9 (Reading, Syntax & Morphology): Revisit Owen's 1917 letter and 'Dulce et Decorum Est' to distinguish 'because' (cause), 'but' (contrast), and 'so' (result), plus prefixes like 'in-' in 'incurable.'");
+      } else {
+        recs.push("Activities 7–9 (Reading, Syntax & Morphology): Excellent close-reading mastery of Owen’s biography, primary source letter, and ironic Latin title.");
+      }
+
+      if (state.essayWordCount < 150 || state.essayIssues.length > 0) {
+        recs.push(`Activity 10 (Opinion Essay): Expand your essay to at least 150 words (currently ${state.essayWordCount}) and check capitalization, terminal punctuation, and advanced vocabulary usage.`);
+      } else {
+        recs.push("Activity 10 (Opinion Essay): Impressive 150+ word argument! Continue supporting every claim about war's futility with specific textual evidence from Owen.");
+      }
+
+      const listEl = document.getElementById('recommendations-list');
+      listEl.innerHTML = recs.slice(0, 8).map((r, i) => `
+        <li class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-blue-200 dark:border-slate-700 flex items-start gap-3 text-xs sm:text-sm text-slate-800 dark:text-slate-200 shadow-sm">
+          <span class="w-6 h-6 rounded-full bg-gradient-to-br from-blue-600 to-indigo-600 text-white font-extrabold text-xs flex items-center justify-center shrink-0 mt-0.5">
+            ${i + 1}
+          </span>
+          <span>${r}</span>
+        </li>
+      `).join('');
+    }
+
+    /* =========================================================================
+       COLORFUL CHARTS (Canvas Bar Chart & Doughnut Chart)
+    ========================================================================= */
+    function renderResultsCharts() {
+      const isDark = document.documentElement.classList.contains('dark');
+      const textColor = isDark ? '#e2e8f0' : '#1e293b';
+      const gridColor = isDark ? 'rgba(148, 163, 184, 0.2)' : 'rgba(100, 116, 139, 0.2)';
+
+      // 1. Bar Chart
+      const barCanvas = document.getElementById('results-bar-chart');
+      const bctx = barCanvas.getContext('2d');
+      const W = barCanvas.width;
+      const H = barCanvas.height;
+      bctx.clearRect(0, 0, W, H);
+
+      const padLeft = 42;
+      const padBottom = 38;
+      const padTop = 20;
+      const padRight = 16;
+      const chartW = W - padLeft - padRight;
+      const chartH = H - padTop - padBottom;
+
+      // Grid lines
+      bctx.font = 'bold 11px Inter, sans-serif';
+      bctx.fillStyle = textColor;
+      bctx.strokeStyle = gridColor;
+      bctx.lineWidth = 1;
+
+      for (let pct = 0; pct <= 100; pct += 25) {
+        const y = padTop + chartH - (pct / 100) * chartH;
+        bctx.beginPath();
+        bctx.moveTo(padLeft, y);
+        bctx.lineTo(W - padRight, y);
+        bctx.stroke();
+        bctx.fillText(`${pct}%`, 4, y + 4);
+      }
+
+      const palette = [
+        '#3b82f6', '#10b981', '#f59e0b', '#8b5cf6', '#ec4899',
+        '#06b6d4', '#f97316', '#14b8a6', '#6366f1', '#eab308'
+      ];
+
+      const barSlotW = chartW / 10;
+      const barW = barSlotW * 0.62;
+
+      for (let i = 1; i <= 10; i++) {
+        const sc = state.scores[i] || 0;
+        const barH = (sc / 100) * chartH;
+        const x = padLeft + (i - 1) * barSlotW + (barSlotW - barW) / 2;
+        const y = padTop + chartH - barH;
+
+        bctx.fillStyle = palette[i - 1];
+        bctx.beginPath();
+        if (bctx.roundRect) {
+          bctx.roundRect(x, y, barW, barH, [6, 6, 0, 0]);
+        } else {
+          bctx.rect(x, y, barW, barH);
+        }
+        bctx.fill();
+
+        bctx.fillStyle = textColor;
+        bctx.textAlign = 'center';
+        bctx.fillText(`${sc}%`, x + barW / 2, Math.max(12, y - 5));
+        bctx.fillText(`A${i}`, x + barW / 2, H - 14);
+      }
+      bctx.textAlign = 'left';
+
+      // 2. Doughnut Chart
+      const donutCanvas = document.getElementById('results-donut-chart');
+      const dctx = donutCanvas.getContext('2d');
+      const dW = donutCanvas.width;
+      const dH = donutCanvas.height;
+      dctx.clearRect(0, 0, dW, dH);
+
+      let earned = 0;
+      let uncheckedPts = 0;
+      let missedPts = 0;
+      for (let i = 1; i <= 10; i++) {
+        const sc = state.scores[i] || 0;
+        earned += sc;
+        if (!state.checked[i]) {
+          uncheckedPts += 100;
+        } else {
+          missedPts += (100 - sc);
+        }
+      }
+
+      const slices = [
+        { label: 'Earned', val: earned, color: '#10b981' },
+        { label: 'Missed', val: missedPts, color: '#f43f5e' },
+        { label: 'Unchecked', val: uncheckedPts, color: '#f59e0b' }
+      ].filter(s => s.val > 0);
+
+      const totalVal = slices.reduce((acc, s) => acc + s.val, 0) || 1;
+      const cx = dW / 2;
+      const cy = dH / 2;
+      const radius = 82;
+      let startAngle = -Math.PI / 2;
+
+      slices.forEach(s => {
+        const sliceAngle = (s.val / totalVal) * Math.PI * 2;
+        dctx.beginPath();
+        dctx.moveTo(cx, cy);
+        dctx.arc(cx, cy, radius, startAngle, startAngle + sliceAngle);
+        dctx.closePath();
+        dctx.fillStyle = s.color;
+        dctx.fill();
+        startAngle += sliceAngle;
+      });
+
+      // Center hole
+      dctx.beginPath();
+      dctx.arc(cx, cy, 48, 0, Math.PI * 2);
+      dctx.fillStyle = isDark ? '#1e293b' : '#fafaf9';
+      dctx.fill();
+
+      const overallPct = Math.round(earned / 10);
+      dctx.fillStyle = textColor;
+      dctx.font = 'extrabold 20px Inter, sans-serif';
+      dctx.textAlign = 'center';
+      dctx.fillText(`${overallPct}%`, cx, cy + 7);
+      dctx.textAlign = 'left';
+
+      document.getElementById('donut-legend').innerHTML = slices.map(s => `
+        <span class="flex items-center gap-1.5 text-slate-700 dark:text-slate-200">
+          <span class="w-3 h-3 rounded-full inline-block" style="background:${s.color};"></span>
+          ${s.label} (${Math.round((s.val / totalVal) * 100)}%)
+        </span>
+      `).join('');
+    }
+
+    function printResults() {
+      window.scrollTo(0, 0);
+      setTimeout(() => {
+        window.print();
+      }, 120);
+    }
+  </script>
+</body>
+</html>
